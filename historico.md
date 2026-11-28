@@ -10,3 +10,4 @@
 | 2026-11-28 | Toda mãe: "Na volta a gente compra" (rua comercial, 3 cortes: teia, barba, esqueleto) | 12:00 |
 | 2026-11-28 | Toda mãe: "Aqui não é hotel!" | 19:00 |
 | 2026-11-29 | Todo filho de madrugada: a missão do biscoito (corredor e cozinha à noite, 3 cortes: laser, minas, corda) | 12:00 |
+| 2026-11-29 | Toda mãe no grupo da família (sala+cozinha, 3 cortes: limoeiro, foguete no telhado, apagão com miojo; virada: Lucas manda a fake news do dinheiro) | 19:00 |
