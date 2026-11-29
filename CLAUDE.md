@@ -30,9 +30,19 @@ Se algo falhar (render, push, Metricool), corrija e tente de novo uma vez. Se fa
 - **Uma frase reconhecível repetida** (ex.: "Uhum.", "Você não é todo mundo!") com **exagero visual crescente** em 3 níveis que funciona sem som.
 - **Virada** de um destes tipos: o filho passa a perna no adulto; o adulto vira criança na frente da autoridade dele; outra pessoa da casa faz igual. Termina em piada, nunca em momento fofo.
 - **Loop**: a última fala ou ação emenda no frame 0 (de preferência a mesma frase na boca de outra pessoa).
-- 24 a 28 segundos. Pergunta nos últimos 2s em caixa escura ("Sua mãe também...? 👇").
+- 22 a 26 segundos. Pergunta em caixa escura junto com a última fala ("Sua mãe também...? 👇").
 - Personagens: só os do motor (mãe, Lucas de camiseta vermelha, Pedro, tia, vó, pai, Seu Jorge), nas mesmas proporções dos exemplos. Iluminação simples do motor, sem bloom ou luzes coloridas.
 
+
+
+## Gancho e loop (dados do YouTube Studio, 29/11)
+
+Primeiras 18h: "Na volta a gente compra" 969 mil (75% continuaram, 121% visualizado), "Já vou, mãe!" 274 mil (73%, 121%), "Vou contar pra mãe!" 74 mil (69%, 101%), "Leva um casaquinho!" 70 mil (72%, 102%), "Aqui não é hotel!" 40 mil (72%, 93%).
+- **Quem passa de 120% visualizado viraliza.** Isso só acontece quando a última fala emenda direto na primeira e o vídeo recomeça sem a pessoa perceber.
+- **Final curto**: no máximo 0,8s depois da última fala. A pergunta na caixa escura aparece JUNTO com a última fala, não depois. Nada de plano parado no fim.
+- **Frame 0 mostra a situação, não só um rosto**: em 1 segundo dá pra entender onde estão e o que está em jogo (o filho pedindo algo para a mãe e o objeto visível). Primeira fala começa antes de 0,3s.
+- A primeira fala de preferência é do filho pedindo algo (o público se identifica com o filho).
+- Meta: "continuaram assistindo" acima de 74%.
 
 ## Estilo visual (obrigatório, aprendido com os vídeos de 26 a 28/11, que fizeram só 40 a 70 mil)
 

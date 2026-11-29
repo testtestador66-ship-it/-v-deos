@@ -22,3 +22,13 @@ Mediana recente do 1º dia: ~250 mil. Abaixo de 100 mil = fraco. Acima de 500 mi
 
 ## Pendente
 - Medir "Todo filho: 'Já vou, mãe!'" (26/11), "Toda vó: 'Leva um casaquinho!'" e "Todo irmão: 'Vou contar pra mãe!'" (27/11) quando os dados chegarem.
+
+## 29/11: primeiras 18h (YouTube Studio)
+| Vídeo | Views 18h | Continuaram | % visualizado |
+|---|---|---|---|
+| Toda mãe: "Na volta a gente compra" | 969 mil | 74,9% | 121,1% |
+| Todo filho: "Já vou, mãe!" | 274 mil | 72,9% | 121,4% |
+| Todo irmão: "Vou contar pra mãe!" | 74 mil | 68,8% | 101,3% |
+| Toda vó: "Leva um casaquinho!" | 70 mil | 71,9% | 102,0% |
+| Toda mãe: "Aqui não é hotel!" | 40 mil | 71,9% | 92,9% |
+Lição: o loop decide. Final que emenda no começo + nada de plano parado no fim. Frame 0 precisa mostrar a situação.
