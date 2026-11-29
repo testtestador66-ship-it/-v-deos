@@ -47,12 +47,12 @@ Primeiras 18h: "Na volta a gente compra" 969 mil (75% continuaram, 121% visualiz
 ## Estilo visual (obrigatório, aprendido com os vídeos de 26 a 28/11, que fizeram só 40 a 70 mil)
 
 Os vídeos que só alternam rostos conversando em cenário vazio vão mal. O que viraliza ("Você não é todo mundo", 578 mil) tem:
-- **Corte que mostra a piada**: cada vez que a frase repetida aparece, corta por ~1s para uma cena que visualiza a frase (ex.: "todo mundo vai" vira todos os amigos na festa; "aqui não é hotel" vira o Lucas num hotel 5 estrelas). Mínimo 3 cortes desses por vídeo, cada um num cenário diferente.
+- **Nada de cortes fantasiosos ou literais** (hotel imaginário, binóculo, telescópio, esqueleto, foguete). O MaAn confirmou que isso quebra os vídeos. O humor vem da situação real da casa e das reações: cara de "sério?" do filho para a câmera, a mãe ficando vermelha, o objeto do pedido, o filho implorando cada vez mais.
 - **Cenários cheios e coloridos**: piso xadrez ou de madeira com tapete, azulejos coloridos, móveis, objetos, quadros, plantas. Nada de parede lisa sozinha.
 - **Planos abertos**: no máximo metade dos planos em close. Mostre o corpo, o cenário e a ação.
 - **Imagem clara**: sem vinheta escura nas bordas, exposição 1.3.
 - Ação física em todo plano (mexer em algo, andar, gesticular), não só boca mexendo.
-- Ver `motor/common.js` (personagens e helpers) e `exemplos/hotel/` (cortes de hotel, cozinha xadrez) como base.
+- Ver `motor/common.js` (personagens e helpers) e `exemplos/hotel/` (cozinha xadrez, estrutura de cena) como base. Não copie os cortes de hotel.
 
 ## Controle de qualidade (obrigatório antes de publicar)
 
