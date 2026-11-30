@@ -5,6 +5,28 @@ Ele guarda o motor de renderização, os exemplos e os vídeos finais (pasta `vi
 
 O dono do canal é o MaAn. Fale sempre em português do Brasil, direto e curto, sem travessões (—).
 
+
+## FÓRMULA POXEL (leia primeiro, vale mais que qualquer outra regra)
+
+Tirada de todos os vídeos do canal (views de 28 dias e primeiras 18h, nov/2026).
+
+**O que os sucessos têm em comum** (novela 2,4M, "vou chamar seu pai" 1,1M, mãe pergunta da escola 1M, "na volta a gente compra" ~1M, madrugada 990k, sala sem professora 880k, casa do amigo 760k, vó chega 730k, viagem de carro ~580k, "você não é todo mundo" 580k, "já vou, mãe!" 530k+, careca 490k):
+1. **Situação que TODO brasileiro viveu na infância**, vista pelo filho. A pessoa pensa "minha mãe era igualzinha" no primeiro segundo.
+2. **Frase famosa da mãe (ou do pai/vó) no título**, entre aspas: "Toda mãe: '<frase>'". Ou "Todo/Toda <pessoa> quando...", "A sala quando...", "Aquele amigo que...".
+3. **Mecânica de 3 rodadas**: o filho pede/tenta, o adulto responde com a frase, 3 vezes, cada vez mais exagerado (o filho implora mais, o adulto fica mais vermelho).
+4. **Virada com hipocrisia ou vingança**: o adulto faz o que proibia, ou o filho usa a frase contra ele, ou outro da casa faz igual.
+5. **Loop**: a última fala emenda na primeira (ex.: "Mas a gente já tá na volta!" volta para "Mãe, compra um sorvete?"). Final no máximo 0,8s depois da última fala. Quem passa de 120% visualizado viraliza.
+6. **Frame 0 com a situação clara**: o filho pedindo, o objeto do pedido visível, primeira fala antes de 0,3s.
+7. **Visual caprichado e real**: cenário brasileiro cheio e colorido (cozinha de piso xadrez, rua com lojas e calçada de pedra portuguesa, sala com novela na TV), câmera acompanhando a ação, metade dos planos abertos, imagem clara.
+8. 20 a 25 segundos.
+
+**O que flopa (evitar sempre)**:
+- Fantasia e sobrenatural ("se tudo virasse realidade" 14k, monstro 27k, Ice Gurt, backrooms) e cortes fantasiosos ou literais (hotel imaginário 40k).
+- Títulos em primeira pessoa ou com emoji e drama ("QUEBREI O VASO... 😱", "Tirei 2 no boletim...", "Como eu me sentia...": todos abaixo de 5k). Compilados e vídeos longos (3k).
+- Situações de nicho (balança da farmácia, extensão, loja sem clientes) e datas comemorativas (foto de natal 52k).
+- Tema visita (24k duas vezes). Profissões só funcionam pela mãe ("Toda mãe no médico"), não sozinhas.
+- Execução fraca: só rostos conversando, cenário vazio, imagem escura, câmera atrás de cabeça, final parado sem loop ("Vou contar pra mãe!" 59k, "Leva um casaquinho!" 70k).
+
 ## Fluxo de cada execução agendada (2 shorts por dia)
 
 0. **Ver o que já está agendado**: rode getScheduledPosts no Metricool (blogId `8384272`, dia de hoje). Se 12:00 e/ou 19:00 já tiverem post, faça só os vídeos dos horários livres. Se os dois estiverem ocupados, avise o MaAn e pare.

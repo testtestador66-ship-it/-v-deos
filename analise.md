@@ -32,3 +32,9 @@ Mediana recente do 1º dia: ~250 mil. Abaixo de 100 mil = fraco. Acima de 500 mi
 | Toda vó: "Leva um casaquinho!" | 70 mil | 71,9% | 102,0% |
 | Toda mãe: "Aqui não é hotel!" | 40 mil | 71,9% | 92,9% |
 Lição: o loop decide. Final que emenda no começo + nada de plano parado no fim. Frame 0 precisa mostrar a situação.
+
+## 30/11: dados até 27/11 (Windsor)
+- "Já vou, mãe!": 119 mil no dia 26 e 413 mil no dia 27 (o 2º dia pode ser maior que o 1º; esperar 48h antes de julgar).
+- "Toda viagem de carro em família": 86 mil no 1º dia e 375 mil no 2º.
+- "Leva um casaquinho!" 70 mil e "Vou contar pra mãe!" 59 mil no 1º dia.
+Fórmula consolidada no CLAUDE.md (seção FÓRMULA POXEL).
