@@ -20,6 +20,16 @@ Tirada de todos os vídeos do canal (views de 28 dias e primeiras 18h, nov/2026)
 7. **Visual caprichado e real**: cenário brasileiro cheio e colorido (cozinha de piso xadrez, rua com lojas e calçada de pedra portuguesa, sala com novela na TV), câmera acompanhando a ação, metade dos planos abertos, imagem clara.
 8. 20 a 25 segundos.
 
+
+**VARIAR O FORMATO (o MaAn reclamou que os vídeos estavam todos iguais).** A fórmula são princípios, não um molde. Nunca use o mesmo formato duas vezes seguidas (confira o historico.md). Formatos que já viralizaram no canal:
+- A. **Frase repetida em 3 rodadas** ("Na volta a gente compra", "Já vou, mãe!", "Vamos ver").
+- B. **"Todo/Toda X:" com vários momentos clássicos** em sequência rápida, com vários personagens ("Todo futebol de rua", "Toda viagem de carro em família", "Todo trabalho em grupo").
+- C. **Grupo e caos coletivo** ("A sala quando a professora sai"): várias crianças, uma regra quebrada, alguém chega.
+- D. **Missão quase sem fala** ("Beber água de madrugada", biscoito): ação, suspense e sons, poucas falas.
+- E. **"Aquele amigo que..."** com uma mania e todo mundo reagindo ("careca", "moletom", "pede um gole", "não sabe guardar segredo").
+- F. **Adulto absorvido** ("Toda mãe vendo novela"): o mundo desaba e o adulto não liga.
+Varie também o lugar (casa, rua, escola, casa da vó, carro, praia) e o elenco (Pedro, vó, pai, Seu Jorge, a turma), não só mãe e Lucas na cozinha.
+
 **O que flopa (evitar sempre)**:
 - Fantasia e sobrenatural ("se tudo virasse realidade" 14k, monstro 27k, Ice Gurt, backrooms) e cortes fantasiosos ou literais (hotel imaginário 40k).
 - Títulos em primeira pessoa ou com emoji e drama ("QUEBREI O VASO... 😱", "Tirei 2 no boletim...", "Como eu me sentia...": todos abaixo de 5k). Compilados e vídeos longos (3k).
