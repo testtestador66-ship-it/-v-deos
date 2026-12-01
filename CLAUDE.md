@@ -91,6 +91,14 @@ Os vídeos que só alternam rostos conversando em cenário vazio vão mal. O que
 
 ## Controle de qualidade (obrigatório antes de publicar)
 
+**Erros vistos no "Todo filho em dia de escola" (01/12), que valem para todos:**
+- A piada física do roteiro TEM que aparecer na tela (ex.: a coberta puxada com o filho agarrado). Se o roteiro diz uma ação, ela vira um plano aberto de 1 a 2s com movimento claro. Nunca pule o gag.
+- Toda virada de tempo ou lugar precisa de um texto grande no meio da tela por 1s ("Sábado, 6:00"), senão ninguém entende a virada.
+- Frame 0 em plano aberto com os dois personagens inteiros e de frente, cabeça e rosto dentro do quadro.
+- Close parado no máximo 2s; close de quem NÃO está falando só como reação curta (até 1s).
+- Ninguém de costas para a câmera em plano nenhum, nem em plano de ambientação.
+- Pergunta final com fonte grande (mínimo 48px) e caixa larga, legível no celular.
+
 - Rosto de quem fala sempre de frente ou em 3/4 (ângulo menor que 50°). Nunca de costas ou de lado.
 - Nenhuma cabeça, braço, porta ou parede entre a câmera e o rosto de quem fala. Câmera nunca dentro de objetos.
 - Cabelo nunca cobre os olhos ou a boca. Nada de cabeça cortada.
