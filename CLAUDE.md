@@ -52,7 +52,7 @@ Varie também o lugar (casa, rua, escola, casa da vó, carro, praia) e o elenco 
 5. **Montar o vídeo** copiando `exemplos/visita/` para uma pasta nova em /home/claude/<nome> (ajuste os caminhos `/home/claude/vai` e a porta do http.server nos scripts). O cronograma T sai das durações reais das falas.
 6. **Revisar** com `bash pv.sh <tempos>` (um tempo por plano) e olhar o `grid.jpg`. Corrigir até passar no CONTROLE DE QUALIDADE.
 7. **Renderizar** (`node render.js shots`), juntar, mixar (`sfx.py`), legendar (`caps.sh`), gerar `sheet.jpg` (um quadro a cada 0,7s) e conferir de novo.
-8. **Publicar**: copie o mp4 final para `videos/AAAA-MM-DD_<slug>.mp4`, faça commit e push na `main`. Agende no Metricool (blogId `8384272`, rede `youtube`, `type: short`, `privacy: public`, `category: COMEDY`, `madeForKids: false`) com o link `https://raw.githubusercontent.com/testtestador66-ship-it/-v-deos/main/videos/<arquivo>.mp4`. Horários: **12:00** e **19:00** (America/Sao_Paulo). Se o horário já passou, use o próximo horário livre.
+8. **Publicar**: copie o mp4 final para `videos/AAAA-MM-DD_<slug>.mp4`, faça commit e push na `main`. NÃO agende no Metricool: o MaAn posta direto pelo app do YouTube (desde 01/12), sempre nos mesmos horários (12:00 e 19:00).
 9. **Mandar o vídeo final** para o MaAn com SendUserFile, com título, horário e o link do planner do Metricool, e registrar em `historico.md` (data, título, tema, horário).
 
 Se algo falhar (render, push, Metricool), corrija e tente de novo uma vez. Se falhar de novo, avise o MaAn com o erro exato e pare.
