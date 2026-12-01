@@ -13,3 +13,4 @@
 | 2026-11-29 | Toda mãe no grupo da família (sala+cozinha, 3 cortes: limoeiro, foguete no telhado, apagão com miojo; virada: Lucas manda a fake news do dinheiro) | 19:00 |
 | 2026-11-30 | Toda mãe: "Vamos ver" (cozinha, sala e área de serviço, sem cortes fantasiosos; virada: o pai responde "vamos ver" pra mãe; loop no "...Vamos ver." do Lucas) | 16:00 |
 | 2026-11-30 | Todo pique-esconde: (formato B; rua de bairro no fim de tarde; Pedro espiando na contagem, Lucas atrás do poste fino, moita que ri, "salve todos", mãe na janela; loop no "Um, dois...") | 20:00 |
+| 2026-12-01 | Todo pai vendo jogo: (formato F; sala de dia, pai cada vez mais perto da TV enquanto panela ferve, cano estoura e a vó chega; Lucas puxa o fio, vizinho grita gol; loop no "Agora não, pai.") | 06:00 |
