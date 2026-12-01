@@ -6,19 +6,22 @@ Ele guarda o motor de renderização, os exemplos e os vídeos finais (pasta `vi
 O dono do canal é o MaAn. Fale sempre em português do Brasil, direto e curto, sem travessões (—).
 
 
-## FÓRMULA POXEL (leia primeiro, vale mais que qualquer outra regra)
+## FÓRMULA POXEL (leia primeiro)
+
+**01/12: VOLTAR AO JEITO DE ANTES.** A média caiu de 300 mil para menos de 100 mil depois de 26/11, quando entraram regras rígidas (molde de 3 rodadas, 20 a 25s, final cortado em 0,5s), horários de postagem aleatórios e postagem automática pelo Metricool. Volta: vídeos de 30 a 36s, humor natural, desfecho que respira, variedade de formatos, e o MaAn posta direto pelo app do YouTube. Use as regras abaixo como guia, não como molde.
 
 Tirada de todos os vídeos do canal (views de 28 dias e primeiras 18h, nov/2026).
 
 **O que os sucessos têm em comum** (novela 2,4M, "vou chamar seu pai" 1,1M, mãe pergunta da escola 1M, "na volta a gente compra" ~1M, madrugada 990k, sala sem professora 880k, casa do amigo 760k, vó chega 730k, viagem de carro ~580k, "você não é todo mundo" 580k, "já vou, mãe!" 530k+, careca 490k):
 1. **Situação que TODO brasileiro viveu na infância**, vista pelo filho. A pessoa pensa "minha mãe era igualzinha" no primeiro segundo.
 2. **Frase famosa da mãe (ou do pai/vó) no título**, entre aspas: "Toda mãe: '<frase>'". Ou "Todo/Toda <pessoa> quando...", "A sala quando...", "Aquele amigo que...".
-3. **Mecânica de 3 rodadas**: o filho pede/tenta, o adulto responde com a frase, 3 vezes, cada vez mais exagerado (o filho implora mais, o adulto fica mais vermelho).
+3. **Escalada**: a situação vai piorando de forma crescente e natural (não precisa ser sempre 3 rodadas da mesma frase).
 4. **Virada com hipocrisia ou vingança**: o adulto faz o que proibia, ou o filho usa a frase contra ele, ou outro da casa faz igual.
-5. **Loop**: a última fala emenda na primeira (ex.: "Mas a gente já tá na volta!" volta para "Mãe, compra um sorvete?"). Final no máximo 0,8s depois da última fala. Quem passa de 120% visualizado viraliza.
+5. **Loop leve** ligando o fim ao começo quando couber, e um **desfecho que respira 1 a 2s** (a reação final precisa ter tempo de ser vista).
 6. **Frame 0 com a situação clara**: o filho pedindo, o objeto do pedido visível, primeira fala antes de 0,3s.
 7. **Visual caprichado e real**: cenário brasileiro cheio e colorido (cozinha de piso xadrez, rua com lojas e calçada de pedra portuguesa, sala com novela na TV), câmera acompanhando a ação, metade dos planos abertos, imagem clara.
-8. 20 a 25 segundos.
+8. **30 a 36 segundos** (era assim na fase em que a média era 300 mil; encurtar para 20 a 25s coincidiu com a queda).
+9. **Humor natural, sem forçar**, sem contadores na tela, e uma pergunta leve no final para puxar comentário.
 
 
 **VARIAR O FORMATO (o MaAn reclamou que os vídeos estavam todos iguais).** A fórmula são princípios, não um molde. Nunca use o mesmo formato duas vezes seguidas (confira o historico.md). Formatos que já viralizaram no canal:
@@ -62,7 +65,7 @@ Se algo falhar (render, push, Metricool), corrija e tente de novo uma vez. Se fa
 - **Uma frase reconhecível repetida** (ex.: "Uhum.", "Você não é todo mundo!") com **exagero visual crescente** em 3 níveis que funciona sem som.
 - **Virada** de um destes tipos: o filho passa a perna no adulto; o adulto vira criança na frente da autoridade dele; outra pessoa da casa faz igual. Termina em piada, nunca em momento fofo.
 - **Loop**: a última fala ou ação emenda no frame 0 (de preferência a mesma frase na boca de outra pessoa).
-- 22 a 26 segundos. Pergunta em caixa escura junto com a última fala ("Sua mãe também...? 👇").
+- 30 a 36 segundos. Pergunta leve em caixa escura no final ("Sua mãe também...? 👇").
 - Personagens: só os do motor (mãe, Lucas de camiseta vermelha, Pedro, tia, vó, pai, Seu Jorge), nas mesmas proporções dos exemplos. Iluminação simples do motor, sem bloom ou luzes coloridas.
 
 
@@ -71,7 +74,7 @@ Se algo falhar (render, push, Metricool), corrija e tente de novo uma vez. Se fa
 
 Primeiras 18h: "Na volta a gente compra" 969 mil (75% continuaram, 121% visualizado), "Já vou, mãe!" 274 mil (73%, 121%), "Vou contar pra mãe!" 74 mil (69%, 101%), "Leva um casaquinho!" 70 mil (72%, 102%), "Aqui não é hotel!" 40 mil (72%, 93%).
 - **Quem passa de 120% visualizado viraliza.** Isso só acontece quando a última fala emenda direto na primeira e o vídeo recomeça sem a pessoa perceber.
-- **Final curto**: no máximo 0,8s depois da última fala. A pergunta na caixa escura aparece JUNTO com a última fala, não depois. Nada de plano parado no fim.
+- **Final**: a reação final respira 1 a 2s e a pergunta aparece nesse momento. Nada de plano morto longo (mais de 2s) nem de corte seco que não deixa a piada assentar.
 - **Frame 0 mostra a situação, não só um rosto**: em 1 segundo dá pra entender onde estão e o que está em jogo (o filho pedindo algo para a mãe e o objeto visível). Primeira fala começa antes de 0,3s.
 - A primeira fala de preferência é do filho pedindo algo (o público se identifica com o filho).
 - Meta: "continuaram assistindo" acima de 74%.
