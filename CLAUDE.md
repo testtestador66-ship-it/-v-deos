@@ -8,7 +8,7 @@ O dono do canal é o MaAn. Fale sempre em português do Brasil, direto e curto, 
 
 ## FÓRMULA POXEL (leia primeiro)
 
-**01/12: VOLTAR AO JEITO DE ANTES.** A média caiu de 300 mil para menos de 100 mil depois de 26/11, quando entraram regras rígidas (molde de 3 rodadas, 20 a 25s, final cortado em 0,5s), horários de postagem aleatórios e postagem automática pelo Metricool. Volta: vídeos de 26 a 29s (ver item 8), humor natural, desfecho que respira, variedade de formatos, e o MaAn posta direto pelo app do YouTube. Use as regras abaixo como guia, não como molde.
+**01/12: VOLTAR AO JEITO DE ANTES.** A média caiu de 300 mil para menos de 100 mil depois de 26/11, quando entraram regras rígidas (molde de 3 rodadas, 20 a 25s, final cortado em 0,5s), horários de postagem aleatórios e postagem automática pelo Metricool. Volta: vídeos de 22 a 26s (ver item 8), humor natural, desfecho que respira, variedade de formatos, e o MaAn posta direto pelo app do YouTube. Use as regras abaixo como guia, não como molde.
 
 Tirada de todos os vídeos do canal (views de 28 dias e primeiras 18h, nov/2026).
 
@@ -20,7 +20,7 @@ Tirada de todos os vídeos do canal (views de 28 dias e primeiras 18h, nov/2026)
 5. **Loop leve** ligando o fim ao começo quando couber, e um **desfecho que respira 1 a 2s** (a reação final precisa ter tempo de ser vista).
 6. **Frame 0 com a situação clara**: o filho pedindo, o objeto do pedido visível, primeira fala antes de 0,3s.
 7. **Visual caprichado e real**: cenário brasileiro cheio e colorido (cozinha de piso xadrez, rua com lojas e calçada de pedra portuguesa, sala com novela na TV), câmera acompanhando a ação, metade dos planos abertos, imagem clara.
-8. **26 a 29 segundos (alvo 28s).** Dados reais de retenção (03/12): os 3 vídeos acima de 124% visualizado (novela 128%, Já vou 126%, Na volta 125%) têm 27 a 29s; os abaixo de 90% (fim de semana, pai quando quebra, DVD) têm 34 a 40s.
+8. **22 a 26 segundos (alvo 24s).** YouTube Studio (03/12): os maiores virais têm 22 a 27s e 115 a 127% de retenção; "Arruma esse quarto" com 34s caiu para 86%. Antes disso, pela conta do Windsor: Dados reais de retenção (03/12): os 3 vídeos acima de 124% visualizado (novela 128%, Já vou 126%, Na volta 125%) têm 27 a 29s; os abaixo de 90% (fim de semana, pai quando quebra, DVD) têm 34 a 40s.
 9. **Humor natural, sem forçar**, sem contadores na tela, e uma pergunta leve no final para puxar comentário.
 
 
@@ -44,9 +44,19 @@ Varie também o lugar (casa, rua, escola, casa da vó, carro, praia) e o elenco 
 - Tema visita (24k duas vezes). Profissões só funcionam pela mãe ("Toda mãe no médico"), não sozinhas.
 - Execução fraca: só rostos conversando, cenário vazio, imagem escura, câmera atrás de cabeça, final parado sem loop ("Vou contar pra mãe!" 59k, "Leva um casaquinho!" 70k).
 
+## ANÁLISE DO YOUTUBE STUDIO (03/12, vale mais que qualquer suposição)
+
+- 28 dias: 32,6 mi de views, 27,2 mil inscritos, 73% continuaram assistindo, 107% visualizado médio.
+- **Gancho**: nos virais a fala entra no quadro 0 e 75 a 78% continuam. "Todo filho em dia de escola" demorou 2s para falar e caiu para 62,8%; "grupo da família" 61,8%. Primeira fala SEMPRE em até 0,2s e a premissa entendida no 1º segundo.
+- **Público em idade escolar**: temas de escola, videogame e pedidos/permissões absurdas funcionam; temas de adulto (grupo da família, fake news, contas) não.
+- **Escalada absurda com frase-chave**: uma frase repetida ("Uhum", "Vamos ver") com pedidos cada vez mais exagerados (só nas falas, sem corte fantasioso). Termine no auge da piada e emende no começo sem pausa.
+- **Personagens fixos**: o público chama o protagonista de Lucas e pede continuações. Sempre os mesmos: Lucas, a mãe, o Pedro (irmão mais velho/amigo), a professora, o Seu Jorge.
+- **Completar a piada**: deixe uma brecha que o público possa imitar nos comentários (ex.: "Mãe, posso trazer um buraco negro pra casa? Uhum"). A pergunta da caixa convida a isso.
+- **Postagem**: 1 a 2 Shorts por dia, entre 12h e 16h ou perto das 19h, nunca vários colados.
+
 ## SISTEMA DE LOOP (03/12: retenção abaixo da média; obrigatório em todo vídeo)
 
-**Retenção por vídeo (Windsor, 03/12):** novela 128% (28,6s), Já vou 126% (27,5s), Na volta 125% (26,9s), Vamos ver 116% (24s), vó chega 115% (32s), vou chamar seu pai 114% (28,6s), todo mundo 112% (28s), madrugada 108% (28,5s). Abaixo de 90%: mãe no fim de semana 84% (35s), pai quando algo quebra 84% (34s), DVD 77% (39s). Conclusão: vídeo curto (26 a 29s), uma situação só, piada a cada 3 a 4s, loop.
+**Retenção por vídeo (Windsor, 03/12):** novela 128% (28,6s), Já vou 126% (27,5s), Na volta 125% (26,9s), Vamos ver 116% (24s), vó chega 115% (32s), vou chamar seu pai 114% (28,6s), todo mundo 112% (28s), madrugada 108% (28,5s). Abaixo de 90%: mãe no fim de semana 84% (35s), pai quando algo quebra 84% (34s), DVD 77% (39s). Conclusão: vídeo curto (22 a 26s), uma situação só, piada a cada 3 a 4s, loop.
 
 Objetivo: a pessoa não perceber onde o vídeo recomeça (meta: acima de 120% visualizado).
 1. **Roteiro em círculo**: escreva o final primeiro. O último plano tem o MESMO enquadramento do frame 0 (mesma câmera, mesmo cenário, mesmo objeto), de preferência com os papéis trocados (quem mandava agora é mandado).
@@ -82,7 +92,7 @@ Se algo falhar (render, push, Metricool), corrija e tente de novo uma vez. Se fa
 - **Uma frase reconhecível repetida** (ex.: "Uhum.", "Você não é todo mundo!") com **exagero visual crescente** em 3 níveis que funciona sem som.
 - **Virada** de um destes tipos: o filho passa a perna no adulto; o adulto vira criança na frente da autoridade dele; outra pessoa da casa faz igual. Termina em piada, nunca em momento fofo.
 - **Loop**: a última fala ou ação emenda no frame 0 (de preferência a mesma frase na boca de outra pessoa).
-- 26 a 29 segundos (alvo 28s). Pergunta leve em caixa escura por 1,5s durante a virada (ver SISTEMA DE LOOP), não no último segundo.
+- 22 a 26 segundos (alvo 24s). Pergunta leve em caixa escura por 1,5s durante a virada (ver SISTEMA DE LOOP), não no último segundo.
 - Personagens: só os do motor (mãe, Lucas de camiseta vermelha, Pedro, tia, vó, pai, Seu Jorge), nas mesmas proporções dos exemplos. Iluminação simples do motor, sem bloom ou luzes coloridas.
 
 
