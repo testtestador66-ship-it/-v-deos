@@ -26,6 +26,8 @@ Tirada de todos os vídeos do canal (views de 28 dias e primeiras 18h, nov/2026)
 
 **Ritmo (pedido do MaAn em 02/12): cortes rápidos, frenético na medida.** Algo novo a cada 1 a 1,5s (corte, punch-in, objeto entrando, expressão mudando). Plano de 0,6 a 1,5s, nunca abaixo de 0,5s (o olho precisa ler a ação) e nunca acima de 2,5s (só o final). Câmera sempre com movimento leve (push-in ou deriva lenta). Som em cada corte. Respiro curto de 0,8 a 1s depois de cada piada antes do próximo corte.
 
+**NÃO REPETIR TEMAS (03/12).** Antes de escrever, compare com TODOS os títulos do canal (Windsor) e com o historico.md. Não pode repetir: o tema, o objeto central (geladeira, telefone, videogame com mãe), nem o tipo de virada já usado. Viradas já gastas: mãe comendo escondida (tem comida em casa, festa), mãe/pai fazendo o que proibiu no mesmo lugar, "era sábado". Varie também quem é o foco: nem todo vídeo é sobre a mãe (irmãos, amigos, pai, vó, turma, vizinhos).
+
 **VARIAR O FORMATO (o MaAn reclamou que os vídeos estavam todos iguais).** A fórmula são princípios, não um molde. Nunca use o mesmo formato duas vezes seguidas (confira o historico.md). Formatos que já viralizaram no canal:
 - A. **Frase repetida em 3 rodadas** ("Na volta a gente compra", "Já vou, mãe!", "Vamos ver").
 - B. **"Todo/Toda X:" com vários momentos clássicos** em sequência rápida, com vários personagens ("Todo futebol de rua", "Toda viagem de carro em família", "Todo trabalho em grupo").
