@@ -42,6 +42,17 @@ Varie também o lugar (casa, rua, escola, casa da vó, carro, praia) e o elenco 
 - Tema visita (24k duas vezes). Profissões só funcionam pela mãe ("Toda mãe no médico"), não sozinhas.
 - Execução fraca: só rostos conversando, cenário vazio, imagem escura, câmera atrás de cabeça, final parado sem loop ("Vou contar pra mãe!" 59k, "Leva um casaquinho!" 70k).
 
+## SISTEMA DE LOOP (03/12: retenção abaixo da média; obrigatório em todo vídeo)
+
+Objetivo: a pessoa não perceber onde o vídeo recomeça (meta: acima de 120% visualizado).
+1. **Roteiro em círculo**: escreva o final primeiro. O último plano tem o MESMO enquadramento do frame 0 (mesma câmera, mesmo cenário, mesmo objeto), de preferência com os papéis trocados (quem mandava agora é mandado).
+2. **Ponte de fala**: a última fala repete ou puxa a primeira (ex.: termina com o filho dizendo a frase da mãe; recomeça com a mãe dizendo a mesma frase).
+3. **Primeira fala em 0,0 a 0,2s**, sem respiro antes. Nos 3 primeiros segundos acontecem pelo menos 3 coisas (fala, ação, reação).
+4. **Final**: corta 0,8 a 1,2s depois da última fala, com o personagem ainda em movimento (nunca parado assentado). Sem fade, sem tela preta, sem outro.
+5. **Pergunta para comentário**: aparece por 1,5s no meio da virada, não no último segundo (a caixa no fim avisa que acabou e a pessoa arrasta). A mesma pergunta vai na descrição.
+6. **Som contínuo**: música e som ambiente sem fade no fim nem no começo; a música tem duração em compassos inteiros para emendar; o ambiente dos últimos 0,3s é o mesmo dos primeiros 0,3s.
+7. **Teste obrigatório**: `bash /home/claude/-v-deos/motor/loop_test.sh final.mp4` e olhar `loop_seam.jpg`. Se der para ver onde recomeça (pulo de cenário, de luz, de volume ou silêncio), corrija.
+
 ## Fluxo de cada execução agendada (2 shorts por dia)
 
 0. **Ver o que já está agendado**: rode getScheduledPosts no Metricool (blogId `8384272`, dia de hoje). Se 12:00 e/ou 19:00 já tiverem post, faça só os vídeos dos horários livres. Se os dois estiverem ocupados, avise o MaAn e pare.
@@ -67,7 +78,7 @@ Se algo falhar (render, push, Metricool), corrija e tente de novo uma vez. Se fa
 - **Uma frase reconhecível repetida** (ex.: "Uhum.", "Você não é todo mundo!") com **exagero visual crescente** em 3 níveis que funciona sem som.
 - **Virada** de um destes tipos: o filho passa a perna no adulto; o adulto vira criança na frente da autoridade dele; outra pessoa da casa faz igual. Termina em piada, nunca em momento fofo.
 - **Loop**: a última fala ou ação emenda no frame 0 (de preferência a mesma frase na boca de outra pessoa).
-- 30 a 36 segundos. Pergunta leve em caixa escura no final ("Sua mãe também...? 👇").
+- 30 a 36 segundos. Pergunta leve em caixa escura por 1,5s durante a virada (ver SISTEMA DE LOOP), não no último segundo.
 - Personagens: só os do motor (mãe, Lucas de camiseta vermelha, Pedro, tia, vó, pai, Seu Jorge), nas mesmas proporções dos exemplos. Iluminação simples do motor, sem bloom ou luzes coloridas.
 
 
@@ -76,7 +87,7 @@ Se algo falhar (render, push, Metricool), corrija e tente de novo uma vez. Se fa
 
 Primeiras 18h: "Na volta a gente compra" 969 mil (75% continuaram, 121% visualizado), "Já vou, mãe!" 274 mil (73%, 121%), "Vou contar pra mãe!" 74 mil (69%, 101%), "Leva um casaquinho!" 70 mil (72%, 102%), "Aqui não é hotel!" 40 mil (72%, 93%).
 - **Quem passa de 120% visualizado viraliza.** Isso só acontece quando a última fala emenda direto na primeira e o vídeo recomeça sem a pessoa perceber.
-- **Final**: a reação final respira 1 a 2s e a pergunta aparece nesse momento. Nada de plano morto longo (mais de 2s) nem de corte seco que não deixa a piada assentar.
+- **Final**: ver SISTEMA DE LOOP (corta 0,8 a 1,2s depois da última fala, com o personagem em movimento). Nada de plano morto longo (mais de 2s) nem de corte seco que não deixa a piada assentar.
 - **Frame 0 mostra a situação, não só um rosto**: em 1 segundo dá pra entender onde estão e o que está em jogo (o filho pedindo algo para a mãe e o objeto visível). Primeira fala começa antes de 0,3s.
 - A primeira fala de preferência é do filho pedindo algo (o público se identifica com o filho).
 - Meta: "continuaram assistindo" acima de 74%.
