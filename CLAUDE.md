@@ -55,6 +55,9 @@ Varie também o lugar (casa, rua, escola, casa da vó, carro, praia) e o elenco 
 - **Gancho visual nos 2 primeiros segundos (Studio, 04/12, sobre o vídeo do tio)**: a primeira fala já vem com uma ação exagerada (pulando, subindo em algo, braços abertos) e o primeiro corte entra até 0,7s, para uma reação exagerada de quem ouve. Nada de plano parado com alguém só falando.
 - **Loop como conversa contínua**: a última fala tem que CHAMAR a primeira, como se uma pessoa passasse a palavra para a outra (ex.: o tio termina com "Né, Pedrinho? Conta pra eles!" e o vídeo recomeça com o Pedro dizendo "Meu tio trabalha na fábrica de videogame!"). Repetir a mesma frase não basta.
 - **Título no padrão que o público reconhece**: ligue o tema ao universo da escola ou da família ("Todo amigo mentiroso na escola:", "Todo irmão...", "Toda mãe: '...'"). "Aquele amigo que..." sozinho para menos gente.
+- **Studio 04/12 (1º dia)**: novela 1,92M (77% / 128%), Na volta 1,2M (74,9% / 124,5%), Vamos ver 675 mil (78,2% / 122,9%) x festa 290 mil (73,7% / 101,9%), arruma esse quarto 286 mil (74,3% / 86,7%), vacina (96,4%), dia de escola 29 mil (62,5% / 97,5%). Os recentes saíram com 31 a 35s mesmo com o prompt pedindo menos: **duração acima de 26s é erro de entrega. Confira com ffprobe e, se passar, encurte (corte respiros e pausas entre falas) antes de publicar.**
+- **Começar no auge**: o quadro 0 já mostra o conflito acontecendo (não a preparação dele).
+- **Fadiga de formato**: vários "Toda mãe / Todo pai" seguidos fazem o público prever a piada. Alterne: grupo/escola ("A sala quando..."), amigos, irmãos, e **continuações dos hits** que o público pede nos comentários ("... 2", com a mesma frase-chave e uma virada nova). Nunca dois títulos seguidos com a mesma abertura.
 - **Postagem**: 1 a 2 Shorts por dia, entre 12h e 16h ou perto das 19h, nunca vários colados.
 
 ## SISTEMA DE LOOP (03/12: retenção abaixo da média; obrigatório em todo vídeo)
