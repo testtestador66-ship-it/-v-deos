@@ -62,6 +62,21 @@ Varie também o lugar (casa, rua, escola, casa da vó, carro, praia) e o elenco 
 - **Quadro 0 é a capa do vídeo** (o feed mostra ele parado antes de tocar): plano aberto e limpo, o rosto de quem fala grande na metade de cima, expressão exagerada já no pico, o objeto do conflito grande e no centro, cores fortes com contraste, algo já em movimento (objeto caindo, braço no ar), push-in rápido de 110% para 100% nos primeiros 0,4s. Nada cobrindo rosto, título ou objeto.
 - **Postagem**: 1 a 2 Shorts por dia, entre 12h e 16h ou perto das 19h, nunca vários colados.
 
+## ROTAÇÃO DE ESTRUTURA (04/12: "evite sempre o mesmo padrão, satura")
+
+Os últimos roteiros repetiram o mesmo esqueleto: frase-chave 3 vezes, escalada, virada, corte no meio do gesto, pergunta na caixa, Pedro culpado, título "Toda X:". Isso satura. Regras:
+- Cada vídeo usa UMA estrutura desta lista, e ela não pode ter aparecido nos 3 últimos vídeos do historico.md (registre a estrutura no historico):
+  1. **Frase-chave em rodadas** (no máximo 1 a cada 4 vídeos).
+  2. **Montagem de momentos clássicos**: 5 a 7 piadas curtas e independentes do mesmo tema, vários personagens, sem frase repetida.
+  3. **Missão quase sem fala**: suspense, som e ação física, no máximo 3 falas.
+  4. **Mal-entendido**: uma frase entendida errado vira uma bola de neve até o fim.
+  5. **Reação em cadeia**: uma ação pequena e real desencadeia um efeito dominó pela casa ou pela escola.
+  6. **Comparação lado a lado**: tela dividida, "Na casa do amigo x Na minha casa", "Na escola x Em casa", o mesmo momento nos dois lados.
+  7. **Adulto absorvido**: o mundo desaba e o adulto não liga.
+  8. **Mania de um personagem**: todo mundo reagindo a ela.
+- Varie também, de um vídeo para o outro: o protagonista (Lucas, Pedro, mãe, pai, vó, professora, Seu Jorge, a turma), quem leva a culpa, o lugar, a hora do dia, o tipo de loop (fala, ação, som ou imagem) e o tipo de virada. A caixa de pergunta aparece em no máximo metade dos vídeos.
+- Frase-chave repetida e "Toda/Todo" no título não são obrigatórios.
+
 ## SISTEMA DE LOOP (03/12: retenção abaixo da média; obrigatório em todo vídeo)
 
 **Retenção por vídeo (Windsor, 03/12):** novela 128% (28,6s), Já vou 126% (27,5s), Na volta 125% (26,9s), Vamos ver 116% (24s), vó chega 115% (32s), vou chamar seu pai 114% (28,6s), todo mundo 112% (28s), madrugada 108% (28,5s). Abaixo de 90%: mãe no fim de semana 84% (35s), pai quando algo quebra 84% (34s), DVD 77% (39s). Conclusão: vídeo curto (22 a 26s), uma situação só, piada a cada 3 a 4s, loop.
@@ -97,7 +112,7 @@ Se algo falhar (render, push, Metricool), corrija e tente de novo uma vez. Se fa
 - Temas que mais funcionam: **mãe em casa** vista pelo filho (novela 2,3M, "vou chamar seu pai" 1,1M, "você não é todo mundo" 577k), vó, escola, e situações de infância brasileira (madrugada 994k, vizinho da bola 624k). Também vale família, irmãos, rua, amigos de infância. Evite profissões e fantasia sem ligação com a vida real.
 - Título curto: "Toda mãe: '<frase dela>'", "Todo/Toda <pessoa> quando...", "Aquele amigo que...".
 - **Frame 0** com rosto e ação: um personagem fala uma frase de conflito antes de 0,5s.
-- **Uma frase reconhecível repetida** (ex.: "Uhum.", "Você não é todo mundo!") com **exagero visual crescente** em 3 níveis que funciona sem som.
+- **Exagero visual crescente** que funciona sem som. Frase repetida só quando a estrutura escolhida for a de rodadas (ver ROTAÇÃO DE ESTRUTURA).
 - **Virada** de um destes tipos: o filho passa a perna no adulto; o adulto vira criança na frente da autoridade dele; outra pessoa da casa faz igual. Termina em piada, nunca em momento fofo.
 - **Loop**: a última fala ou ação emenda no frame 0 (de preferência a mesma frase na boca de outra pessoa).
 - 22 a 26 segundos (alvo 24s). Pergunta leve em caixa escura por 1,5s durante a virada (ver SISTEMA DE LOOP), não no último segundo.
