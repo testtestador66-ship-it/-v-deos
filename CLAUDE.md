@@ -83,6 +83,8 @@ Os últimos roteiros repetiram o mesmo esqueleto: frase-chave 3 vezes, escalada,
 - Varie também, de um vídeo para o outro: o protagonista (Lucas, Pedro, mãe, pai, vó, professora, Seu Jorge, a turma), quem leva a culpa, o lugar, a hora do dia, o tipo de loop (fala, ação, som ou imagem) e o tipo de virada. A caixa de pergunta aparece em no máximo metade dos vídeos.
 - Frase-chave repetida e "Toda/Todo" no título não são obrigatórios.
 
+**08/12: "não quero vídeos que parecem cópias, que só mudam os personagens".** Trocar personagem ou lugar NÃO torna uma ideia nova. Comece pela MECÂNICA da piada e confira se ela é diferente das últimas 6: negociação, esconderijo/farsa, vergonha alheia/injustiça, mal-entendido, reação em cadeia, mania, adulto absorvido, frase em rodadas, brecha na regra, plano que dá errado, troca de papéis... Desafio no início, caixa de pergunta e o tipo de loop entram só quando a ideia pede, não como molde fixo. Antes de escrever o prompt completo, se houver dúvida, mande 3 ideias de 2 linhas com mecânicas diferentes para o MaAn escolher.
+
 ## SISTEMA DE LOOP (03/12: retenção abaixo da média; obrigatório em todo vídeo)
 
 **Retenção por vídeo (Windsor, 03/12):** novela 128% (28,6s), Já vou 126% (27,5s), Na volta 125% (26,9s), Vamos ver 116% (24s), vó chega 115% (32s), vou chamar seu pai 114% (28,6s), todo mundo 112% (28s), madrugada 108% (28,5s). Abaixo de 90%: mãe no fim de semana 84% (35s), pai quando algo quebra 84% (34s), DVD 77% (39s). Conclusão: vídeo curto (22 a 26s), uma situação só, piada a cada 3 a 4s, loop.
