@@ -87,6 +87,14 @@ Os últimos roteiros repetiram o mesmo esqueleto: frase-chave 3 vezes, escalada,
 
 **09/12: "quero algo que todo mundo já viveu, não coisas fictícias".** Cada momento do vídeo tem que ser algo que a pessoa REALMENTE viveu na infância e reconhece na hora (mãe errando o nome dos filhos, fingir que tá dormindo no carro, shampoo no olho, "esqueci o que ia falar"). Nada de gag inventada ou improvável (contrato assinado, receita lida na apresentação, avalanche de guarda-roupa, cachorro de lençol). Teste: "isso já aconteceu comigo ou com alguém da minha casa?" Se a resposta for "não", corta. O exagero fica só na reação (expressão, tom), não no acontecimento.
 
+**09/12: OS 3 PRIMEIROS SEGUNDOS (reforço pedido pelo MaAn).** Todo prompt traz uma linha do tempo de 0,0 a 3,0s quadro a quadro:
+- 0,0s: a primeira fala e um SOM DE IMPACTO juntos, já no pico do problema (nada de preparação).
+- até 0,4s: push-in rápido de 110% para 100% no quadro 0.
+- até 0,7s: primeiro corte, para a reação exagerada de outra pessoa.
+- até 1,5s: segundo corte, mostrando o tamanho do problema (o objeto, o lugar, todo mundo envolvido).
+- até 3,0s: terceiro acontecimento, que piora a situação e faz a pessoa querer ver o que vem depois.
+- Em 3s, três coisas diferentes acontecem e a premissa está 100% clara sem som. O texto na tela é só o título (mais o desafio, quando houver).
+
 ## SISTEMA DE LOOP (03/12: retenção abaixo da média; obrigatório em todo vídeo)
 
 **Retenção por vídeo (Windsor, 03/12):** novela 128% (28,6s), Já vou 126% (27,5s), Na volta 125% (26,9s), Vamos ver 116% (24s), vó chega 115% (32s), vou chamar seu pai 114% (28,6s), todo mundo 112% (28s), madrugada 108% (28,5s). Abaixo de 90%: mãe no fim de semana 84% (35s), pai quando algo quebra 84% (34s), DVD 77% (39s). Conclusão: vídeo curto (22 a 26s), uma situação só, piada a cada 3 a 4s, loop.
