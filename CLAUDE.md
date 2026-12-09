@@ -95,6 +95,11 @@ Os últimos roteiros repetiram o mesmo esqueleto: frase-chave 3 vezes, escalada,
 - até 3,0s: terceiro acontecimento, que piora a situação e faz a pessoa querer ver o que vem depois.
 - Em 3s, três coisas diferentes acontecem e a premissa está 100% clara sem som. O texto na tela é só o título (mais o desafio, quando houver).
 
+**09/12 (Studio, primeiras 2h): o que limita as views é o "continuaram assistindo" nos primeiros segundos.**
+- Melhor: "Mãe na praia: 'Só até o joelho!'" 241,6 mil em 2h, 78,36% continuaram (7,3x a mediana em 50h). Quadro 0 com cenário vibrante e diferente (praia), o filho já pedindo com o objeto à vista (boias) e a frase famosa da mãe chegando em 1s.
+- Piores: "Toda apresentação de trabalho" 31,7 mil, 57,06% (abertura neutra "Bom dia, o nosso trabalho é sobre...", primeira piada só aos 7s); "Vale nota?" 45,8 mil, 69,40% (queda entre 0,5 e 1,5s, a pergunta não gerou curiosidade); "Fofoca na sala" 39,1 mil e "Quando a luz acaba" 38,2 mil, 73%.
+- Regras: (1) a primeira fala JÁ É o conflito ou a frase mais forte do vídeo, nunca uma introdução; a primeira risada vem até 2s. (2) Menos sala de aula: no máximo 1 vídeo de escola a cada 4; prefira família, irmãos, praia, rua, casa da vó. (3) Manter duração e ritmo atuais (o visualizado médio passa de 100%).
+
 ## SISTEMA DE LOOP (03/12: retenção abaixo da média; obrigatório em todo vídeo)
 
 **Retenção por vídeo (Windsor, 03/12):** novela 128% (28,6s), Já vou 126% (27,5s), Na volta 125% (26,9s), Vamos ver 116% (24s), vó chega 115% (32s), vou chamar seu pai 114% (28,6s), todo mundo 112% (28s), madrugada 108% (28,5s). Abaixo de 90%: mãe no fim de semana 84% (35s), pai quando algo quebra 84% (34s), DVD 77% (39s). Conclusão: vídeo curto (22 a 26s), uma situação só, piada a cada 3 a 4s, loop.
