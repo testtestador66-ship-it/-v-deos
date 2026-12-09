@@ -34,3 +34,4 @@
 | 2026-12-08 | Dia de lavar o quintal (estrutura: reação em cadeia; foco no Pedro; quintal; virada: o lençol cai no Seu Jorge; loop de ação; caixa de pergunta 'Sua mãe também lavava o quintal assim?'; efeitos sonoros reais) | postagem manual pelo app |
 | 2026-12-08 | Toda apresentação de trabalho (mecânica: vergonha alheia e injustiça; sala de aula; virada: quem não fez nada leva 10; loop: apresentação de novo amanhã; sem desafio e sem caixa; efeitos sonoros reais) | postagem manual pelo app |
 | 2026-12-09 | Quando a luz acaba (mecânica: situação real em família, apagão; sala à noite; foco na família toda; loop: a luz cai de novo; caixa de pergunta; efeitos sonoros reais) | postagem manual pelo app |
+| 2026-12-09 | Todo irmão: 'Eu vou na frente!' (mecânica: disputa real entre irmãos; garagem; foco nos irmãos, pai e vó; loop: "Bora!" e eles correm de novo; caixa de pergunta; efeitos sonoros reais) | postagem manual pelo app |
