@@ -36,3 +36,4 @@
 | 2026-12-09 | Quando a luz acaba (mecânica: situação real em família, apagão; sala à noite; foco na família toda; loop: a luz cai de novo; caixa de pergunta; efeitos sonoros reais) | postagem manual pelo app |
 | 2026-12-09 | Todo irmão: 'Eu vou na frente!' (mecânica: disputa real entre irmãos; garagem; foco nos irmãos, pai e vó; loop: "Bora!" e eles correm de novo; caixa de pergunta; efeitos sonoros reais) | postagem manual pelo app |
 | 2026-12-10 | Todo pai: 'Tô segurando!' (mecânica: situação real com ironia; rua; foco no pai e no Lucas; loop: o pai solta de novo; caixa de pergunta; efeitos sonoros reais) | postagem manual pelo app |
+| 2026-12-10 | Cortando o cabelo em casa (mecânica: desastre lento real; cozinha; foco no pai e no Lucas; loop: o Pedro senta na cadeira; caixa de pergunta; efeitos sonoros reais) | postagem manual pelo app |
