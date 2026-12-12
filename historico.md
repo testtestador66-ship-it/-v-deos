@@ -39,3 +39,4 @@
 | 2026-12-10 | Cortando o cabelo em casa (mecânica: desastre lento real; cozinha; foco no pai e no Lucas; loop: o Pedro senta na cadeira; caixa de pergunta; efeitos sonoros reais) | postagem manual pelo app |
 | 2026-12-11 | Hora do xarope (mecânica: negociação real; sala à noite; foco no Lucas e na mãe; loop: Lucas com a colher, papéis trocados; caixa de pergunta; efeitos sonoros reais) | postagem manual pelo app |
 | 2026-12-11 | Vó: 'Não conta pra sua mãe!' (mecânica: farsa real; cozinha da vó; foco na vó e no Lucas; loop: a vó dá dinheiro pra mãe no mesmo enquadramento; caixa de pergunta; efeitos sonoros reais) | postagem manual pelo app |
+| 2026-12-12 | Mãe chamando pelo nome completo (mecânica: mal-entendido com confissões; sala e corredor; foco no Lucas; loop: a mãe puxa o ar para o grito; caixa de pergunta; efeitos sonoros reais) | postagem manual pelo app |
