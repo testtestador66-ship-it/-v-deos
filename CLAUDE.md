@@ -162,44 +162,6 @@ Primeiras 18h: "Na volta a gente compra" 969 mil (75% continuaram, 121% visualiz
 - A primeira fala de preferência é do filho pedindo algo (o público se identifica com o filho).
 - Meta: "continuaram assistindo" acima de 74%.
 
-## PADRÃO VISUAL ALTO (13/12, pedido do MaAn: "melhore DEMAIS")
-
-Vale para todo vídeo, por cima das regras de estilo abaixo. Mantém o low poly PS2, mas caprichado como um jogo bem feito da época. Se faltar tempo, corte planos, nunca qualidade.
-
-**Os 3 primeiros segundos (prioridade máxima)**
-- O quadro 0 é desenhado como um pôster: composição em terços, o rosto de quem fala ocupa uns 30% da altura na metade de cima, o objeto do conflito no centro, o fundo com a cor complementar da roupa do personagem para destacar (ex.: camiseta vermelha contra fundo azul/verde).
-- Quadro de impacto no 0,0s: 2 quadros de "hold" na pose mais extrema, tremor de câmera curto (4 a 6 quadros, amplitude pequena) e partículas reais da ação (poeira, gotas, papel, migalhas), nunca efeitos fantasiosos.
-- Push-in de 110% para 100% com ease-out forte (rápido no começo, assentando).
-- O texto de impacto: Inter Black branco com contorno preto grosso (8px) e sombra, pop de 70% a 110% a 100% em 4 quadros, levemente inclinado (-3°).
-- O título no topo é o mesmo em todo vídeo: faixa com fundo sólido de cor forte, texto grande e legível, sem cobrir rostos.
-- Cada corte dos 3 primeiros segundos muda o tamanho do plano (aberto, close, aberto) e tem um som.
-- Antes de qualquer outra coisa, renderize o quadro 0 em resolução final e compare com a capa da praia: se não estiver tão chamativo quanto, refaça antes de seguir.
-
-**Animação**
-- Os 12 princípios em todo movimento: antecipação antes de cada ação, overshoot com assentamento, arcos (nada anda em linha reta), timing variado (rápido e lento no mesmo gesto), slow in/slow out.
-- Pose base viva: respiração no peito, peso do corpo trocando de perna a cada 2 a 3s, piscar a cada 2 a 4s (com piscada dupla às vezes), micro-movimentos de cabeça.
-- Mãos sempre atuando: gestos que acompanham a fala (apontar, mão na cintura, mão no rosto, contar nos dedos). Nunca braços parados ao lado do corpo em quem fala.
-- Rosto: boca com pelo menos 4 formas (fechada, A, O, E/I) sincronizadas com o áudio, sobrancelhas que sobem e descem com a emoção, olhos que olham para quem fala e para o objeto.
-- Movimento secundário em tudo que é solto: cabelo, roupa, alças de bolsa, sacolas, cortinas, folhas.
-- Andar com contato, passagem e subida (o corpo sobe e desce, os braços balançam ao contrário das pernas).
-- Câmera com ease em todo movimento, nunca linear; deriva lenta e constante nos planos parados.
-
-**Cenários**
-- No mínimo 25 objetos diferentes por cenário, em 3 camadas (primeiro plano na borda, meio, fundo). Nada de parede, chão ou céu de cor única: tudo com textura em canvas (azulejo, madeira com veios, tijolo, pedra portuguesa, tecido estampado, nuvens no céu).
-- Paleta definida por cenário com 1 cor dominante, 1 cor de destaque e neutros; cores vivas e quentes, sem cinza apagado.
-- Desgaste e vida: manchas leves, rejunte, cartazes escritos à mão, plantas, fios, objetos fora do lugar, como uma casa ou rua brasileira de verdade.
-- Profundidade: névoa leve só no fundo externo, objetos do fundo um pouco menos saturados, sombra de contato embaixo de todo objeto e personagem.
-- Luz do motor bem ajustada: uma luz principal quente (sol ou lâmpada) com sombras suaves e uma luz de preenchimento fria clara. Sem bloom e sem luz colorida.
-
-**Roupas**
-- Cada personagem tem roupa com camadas e detalhes: gola, mangas com barra, costuras, estampa ou listras, bolsos, cinto ou elástico, tênis ou chinelo com sola de outra cor, meia quando couber.
-- Roupas com textura em canvas (malha, jeans, estampa floral, xadrez, listrado), nunca cor chapada.
-- Guarda-roupa fixo (para o público reconhecer): Lucas de camiseta vermelha com gola branca e um número ou listra no peito, bermuda jeans, tênis branco com sola azul. Mãe de blusa florida ou listrada, calça ou saia colorida, brincos e coque. Pedro de camiseta verde com estampa, bermuda cargo. Pai de camisa polo ou regata, bermuda, chinelo. Vó de vestido florido, cardigã, óculos na corrente. Seu Jorge de camisa xadrez aberta sobre regata, boné.
-- Roupa combina com o lugar (praia: sunga/maiô e chinelo; inverno: moletom), mas sempre mantendo a cor-assinatura de cada personagem.
-
-**Conferência**
-- Antes do render final: grid de todos os planos e comparação lado a lado com o melhor vídeo recente. Se algum plano tiver fundo pobre, roupa chapada ou personagem parado, refaça esse plano.
-
 ## Estilo visual (obrigatório, aprendido com os vídeos de 26 a 28/11, que fizeram só 40 a 70 mil)
 
 Os vídeos que só alternam rostos conversando em cenário vazio vão mal. O que viraliza ("Você não é todo mundo", 578 mil) tem:
