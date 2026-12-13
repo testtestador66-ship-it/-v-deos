@@ -102,13 +102,15 @@ Os últimos roteiros repetiram o mesmo esqueleto: frase-chave 3 vezes, escalada,
 
 **12/12 (Studio, 1ª hora de "Mãe chamando pelo nome completo"): 11 mil views (típico 29 a 46 mil), 70,63% continuaram (típico 73 a 76%), 101,8% visualizado (típico 109 a 112%).** Os comentários entenderam a piada, mas o quadro 0 não vendeu. Diagnóstico: quem gritava (a mãe) estava pequena no fundo, o conflito era só um som (nada visível), três vídeos seguidos dentro de casa, e o final explicava tudo (blusa) e terminava com corrida, sem motivo para rever.
 - **Rosto de quem fala a primeira fala GRANDE no quadro 0** (metade de cima da tela). Nunca o personagem principal pequeno no fundo.
-- **O conflito precisa ser VISÍVEL no quadro 0**, não só ouvido: um objeto, uma bagunça, uma ação (como as boias da praia). Se a piada é uma frase gritada, ela também aparece como texto de impacto grande no meio da tela de 0,0 a 0,7s (pop, some sem fade), além do título.
+- **O conflito precisa ser VISÍVEL no quadro 0**, não só ouvido: um objeto, uma bagunça, uma ação (como as boias da praia). Sem texto de impacto no meio da tela (o MaAn tirou da feira): o texto na tela é só o título e as legendas.
 - **Alternar cenários**: depois de 2 vídeos dentro de casa, o próximo é fora (praia, rua, quintal, piscina, carro, feira, padaria).
 - **Loop sem desfecho resolvido**: o último plano termina no meio de uma pergunta ou de uma ameaça que a primeira fala responde, e o corte é no máximo 0,3s depois da última sílaba. Nada de corrida ou ação de transição entre a última fala e o corte.
 
 **13/12 (Studio, 28 dias): 52,3 mi de views, +34,8 mil inscritos, 73% continuaram, duração média caiu de 34s para 30s.**
 - Topo: "Toda mãe vendo novela" 7,65M (75,9%) e "Mãe na praia: 'só até o joelho!'" 3,62M (75,6%). Fundo: "Todo médico" 59,7%, "Todo irmão: 'Vou contar pra mãe!'" 62,9%, "Toda mãe quando você fala tô entediado" 65,4% (todos abaixo de 200 mil), "A mãe sempre acha tudo" com 36s.
 - Conclusão: o que separa sucesso de fracasso é o "continuaram assistindo" acima de 73%. Fórmula mais forte agora: **MÃE (ou pai/vó) + LUGAR VIBRANTE + FRASE FAMOSA** ("Mãe na praia: '...'", "Mãe na feira: '...'"), situação universal de família, frase mais marcante no quadro 0, 22 a 27s. Temas específicos (médico, tédio) e ganchos lentos ficam para trás.
+
+**13/12 (MaAn): o visual atual (cenários, roupas, título, enquadramentos, cores) fica como está.** Não mude o estilo dos vídeos. Quando pedir animação melhor, melhore só o movimento dos personagens (gestos, expressões, boca, andar, reações), dentro do estilo e dos modelos de sempre.
 
 ## SISTEMA DE LOOP (03/12: retenção abaixo da média; obrigatório em todo vídeo)
 
