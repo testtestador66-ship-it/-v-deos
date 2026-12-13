@@ -106,6 +106,10 @@ Os últimos roteiros repetiram o mesmo esqueleto: frase-chave 3 vezes, escalada,
 - **Alternar cenários**: depois de 2 vídeos dentro de casa, o próximo é fora (praia, rua, quintal, piscina, carro, feira, padaria).
 - **Loop sem desfecho resolvido**: o último plano termina no meio de uma pergunta ou de uma ameaça que a primeira fala responde, e o corte é no máximo 0,3s depois da última sílaba. Nada de corrida ou ação de transição entre a última fala e o corte.
 
+**13/12 (Studio, 28 dias): 52,3 mi de views, +34,8 mil inscritos, 73% continuaram, duração média caiu de 34s para 30s.**
+- Topo: "Toda mãe vendo novela" 7,65M (75,9%) e "Mãe na praia: 'só até o joelho!'" 3,62M (75,6%). Fundo: "Todo médico" 59,7%, "Todo irmão: 'Vou contar pra mãe!'" 62,9%, "Toda mãe quando você fala tô entediado" 65,4% (todos abaixo de 200 mil), "A mãe sempre acha tudo" com 36s.
+- Conclusão: o que separa sucesso de fracasso é o "continuaram assistindo" acima de 73%. Fórmula mais forte agora: **MÃE (ou pai/vó) + LUGAR VIBRANTE + FRASE FAMOSA** ("Mãe na praia: '...'", "Mãe na feira: '...'"), situação universal de família, frase mais marcante no quadro 0, 22 a 27s. Temas específicos (médico, tédio) e ganchos lentos ficam para trás.
+
 ## SISTEMA DE LOOP (03/12: retenção abaixo da média; obrigatório em todo vídeo)
 
 **Retenção por vídeo (Windsor, 03/12):** novela 128% (28,6s), Já vou 126% (27,5s), Na volta 125% (26,9s), Vamos ver 116% (24s), vó chega 115% (32s), vou chamar seu pai 114% (28,6s), todo mundo 112% (28s), madrugada 108% (28,5s). Abaixo de 90%: mãe no fim de semana 84% (35s), pai quando algo quebra 84% (34s), DVD 77% (39s). Conclusão: vídeo curto (22 a 26s), uma situação só, piada a cada 3 a 4s, loop.
