@@ -41,3 +41,4 @@
 | 2026-12-11 | Vó: 'Não conta pra sua mãe!' (mecânica: farsa real; cozinha da vó; foco na vó e no Lucas; loop: a vó dá dinheiro pra mãe no mesmo enquadramento; caixa de pergunta; efeitos sonoros reais) | postagem manual pelo app |
 | 2026-12-12 | Mãe chamando pelo nome completo (mecânica: mal-entendido com confissões; sala e corredor; foco no Lucas; loop: a mãe puxa o ar para o grito; caixa de pergunta; efeitos sonoros reais) | postagem manual pelo app |
 | 2026-12-13 | Perdido na feira (mecânica: vergonha alheia real; feira, externo; foco no Lucas; loop: a pergunta do pastel respondida pela primeira fala; caixa de pergunta; efeitos sonoros reais) | postagem manual pelo app |
+| 2026-12-14 | Toda mãe: 'Só vou dar uma olhadinha' (mecânica: adulto absorvido + filho usa a frase contra a mãe; loja de roupas e calçada; foco na mãe e no Lucas; loop: a mãe para na próxima liquidação; caixa de pergunta; efeitos sonoros reais) | postagem manual pelo app |
