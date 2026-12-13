@@ -110,6 +110,8 @@ Os últimos roteiros repetiram o mesmo esqueleto: frase-chave 3 vezes, escalada,
 - Topo: "Toda mãe vendo novela" 7,65M (75,9%) e "Mãe na praia: 'só até o joelho!'" 3,62M (75,6%). Fundo: "Todo médico" 59,7%, "Todo irmão: 'Vou contar pra mãe!'" 62,9%, "Toda mãe quando você fala tô entediado" 65,4% (todos abaixo de 200 mil), "A mãe sempre acha tudo" com 36s.
 - Conclusão: o que separa sucesso de fracasso é o "continuaram assistindo" acima de 73%. Fórmula mais forte agora: **MÃE (ou pai/vó) + LUGAR VIBRANTE + FRASE FAMOSA** ("Mãe na praia: '...'", "Mãe na feira: '...'"), situação universal de família, frase mais marcante no quadro 0, 22 a 27s. Temas específicos (médico, tédio) e ganchos lentos ficam para trás.
 
+**13/12 (Studio, guia completo):** título no topo desde o quadro 0 situando a premissa, sem entregar a piada final; corte toda pausa entre falas; enquadramento muda a cada 2 a 3s; meta de "continuaram assistindo" acima de 75%.
+
 **13/12 (MaAn): o visual atual (cenários, roupas, título, enquadramentos, cores) fica como está.** Não mude o estilo dos vídeos. Quando pedir animação melhor, melhore só o movimento dos personagens (gestos, expressões, boca, andar, reações), dentro do estilo e dos modelos de sempre.
 
 ## SISTEMA DE LOOP (03/12: retenção abaixo da média; obrigatório em todo vídeo)
@@ -120,7 +122,7 @@ Objetivo: a pessoa não perceber onde o vídeo recomeça (meta: acima de 120% vi
 1. **Roteiro em círculo**: escreva o final primeiro. O último plano tem o MESMO enquadramento do frame 0 (mesma câmera, mesmo cenário, mesmo objeto), de preferência com os papéis trocados (quem mandava agora é mandado).
 2. **Ponte de fala**: a última fala repete ou puxa a primeira (ex.: termina com o filho dizendo a frase da mãe; recomeça com a mãe dizendo a mesma frase).
 3. **Primeira fala em 0,0 a 0,2s**, sem respiro antes. Nos 3 primeiros segundos acontecem pelo menos 3 coisas (fala, ação, reação).
-4. **Final**: corta 0,8 a 1,2s depois da última fala, com o personagem ainda em movimento (nunca parado assentado). Sem fade, sem tela preta, sem outro.
+4. **Final (13/12, Studio)**: corte SECO no pico da última reação ou fala, no máximo 0,3s depois da última sílaba, com o personagem ainda em movimento. Sem respiro, sem fade, sem tela preta, sem outro.
 5. **Pergunta para comentário**: aparece por 1,5s no meio da virada, não no último segundo (a caixa no fim avisa que acabou e a pessoa arrasta). A mesma pergunta vai na descrição.
 6. **Som contínuo**: música e som ambiente sem fade no fim nem no começo; a música tem duração em compassos inteiros para emendar; o ambiente dos últimos 0,3s é o mesmo dos primeiros 0,3s.
 7. **Teste obrigatório**: `bash /home/claude/-v-deos/motor/loop_test.sh final.mp4` e olhar `loop_seam.jpg`. Se der para ver onde recomeça (pulo de cenário, de luz, de volume ou silêncio), corrija.
@@ -159,7 +161,7 @@ Se algo falhar (render, push, Metricool), corrija e tente de novo uma vez. Se fa
 
 Primeiras 18h: "Na volta a gente compra" 969 mil (75% continuaram, 121% visualizado), "Já vou, mãe!" 274 mil (73%, 121%), "Vou contar pra mãe!" 74 mil (69%, 101%), "Leva um casaquinho!" 70 mil (72%, 102%), "Aqui não é hotel!" 40 mil (72%, 93%).
 - **Quem passa de 120% visualizado viraliza.** Isso só acontece quando a última fala emenda direto na primeira e o vídeo recomeça sem a pessoa perceber.
-- **Final**: ver SISTEMA DE LOOP (corta 0,8 a 1,2s depois da última fala, com o personagem em movimento). Nada de plano morto longo (mais de 2s) nem de corte seco que não deixa a piada assentar.
+- **Final**: ver SISTEMA DE LOOP (corte seco até 0,3s depois da última fala, no pico da reação). Nada de plano morto nem despedida.
 - **Frame 0 mostra a situação, não só um rosto**: em 1 segundo dá pra entender onde estão e o que está em jogo (o filho pedindo algo para a mãe e o objeto visível). Primeira fala começa antes de 0,3s.
 - A primeira fala de preferência é do filho pedindo algo (o público se identifica com o filho).
 - Meta: "continuaram assistindo" acima de 74%.
