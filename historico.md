@@ -49,3 +49,4 @@
 | 2026-12-18 | Sorvete no freezer (mecânica: decepção real em rodadas; cozinha e sala; foco no Lucas; virada: o pai cai igual; loop: pega o feijão, tem sorvete; caixa de pergunta; efeitos sonoros reais) | postagem manual pelo app |
 | 2026-12-19 | Pai: 'Deixa eu só ver esse dente!' (mecânica: o truque do pai para arrancar o dente; sala; foco no pai e no Lucas; virada: o Lucas faz o mesmo com o Pedro; loop: papéis trocados; caixa de pergunta; efeitos sonoros reais) | postagem manual pelo app |
 | 2026-12-20 | Fingindo que tomou banho (mecânica: farsa e inspeção; banheiro e corredor; foco no Lucas e na mãe; virada: o pai faz igual; loop: o pai no lugar do Lucas; caixa de pergunta; efeitos sonoros reais) | postagem manual pelo app |
+| 2026-12-21 | Mãe: 'Acabei de passar pano!' (mecânica: o chão molhado; sala; foco na mãe e no Lucas; virada: o pai entra de bota suja; loop: o pé no ar na porta; caixa de pergunta; efeitos sonoros reais) | postagem manual pelo app |
