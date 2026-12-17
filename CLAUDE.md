@@ -101,7 +101,7 @@ Os últimos roteiros repetiram o mesmo esqueleto: frase-chave 3 vezes, escalada,
 - Regras: (1) a primeira fala JÁ É o conflito ou a frase mais forte do vídeo, nunca uma introdução; a primeira risada vem até 2s. (2) Menos sala de aula: no máximo 1 vídeo de escola a cada 4; prefira família, irmãos, praia, rua, casa da vó. (3) Manter duração e ritmo atuais (o visualizado médio passa de 100%).
 
 **12/12 (Studio, 1ª hora de "Mãe chamando pelo nome completo"): 11 mil views (típico 29 a 46 mil), 70,63% continuaram (típico 73 a 76%), 101,8% visualizado (típico 109 a 112%).** Os comentários entenderam a piada, mas o quadro 0 não vendeu. Diagnóstico: quem gritava (a mãe) estava pequena no fundo, o conflito era só um som (nada visível), três vídeos seguidos dentro de casa, e o final explicava tudo (blusa) e terminava com corrida, sem motivo para rever.
-- **Rosto de quem fala a primeira fala GRANDE no quadro 0** (metade de cima da tela). Nunca o personagem principal pequeno no fundo.
+- (Substituído em 17/12, ver abaixo: o rosto gigante em primeiro plano piorou o gancho.)
 - **O conflito precisa ser VISÍVEL no quadro 0**, não só ouvido: um objeto, uma bagunça, uma ação (como as boias da praia). Sem texto de impacto no meio da tela (o MaAn tirou da feira): o texto na tela é só o título e as legendas.
 - **Alternar cenários**: depois de 2 vídeos dentro de casa, o próximo é fora (praia, rua, quintal, piscina, carro, feira, padaria).
 - **Loop sem desfecho resolvido**: o último plano termina no meio de uma pergunta ou de uma ameaça que a primeira fala responde, e o corte é no máximo 0,3s depois da última sílaba. Nada de corrida ou ação de transição entre a última fala e o corte.
@@ -113,6 +113,15 @@ Os últimos roteiros repetiram o mesmo esqueleto: frase-chave 3 vezes, escalada,
 **13/12 (Studio, guia completo):** título no topo desde o quadro 0 situando a premissa, sem entregar a piada final; corte toda pausa entre falas; enquadramento muda a cada 2 a 3s; meta de "continuaram assistindo" acima de 75%.
 
 **13/12 (MaAn): o visual atual (cenários, roupas, título, enquadramentos, cores) fica como está.** Não mude o estilo dos vídeos. Quando pedir animação melhor, melhore só o movimento dos personagens (gestos, expressões, boca, andar, reações), dentro do estilo e dos modelos de sempre.
+
+**17/12: POR QUE OS GANCHOS PIORARAM (análise quadro a quadro dos 7 últimos x "Mãe na praia").** Regras que valem acima das anteriores:
+1. **Quadro 0 ABERTO como a praia**: os dois personagens inteiros (da cabeça ao pé), de frente, lado a lado, com o lugar e o objeto visíveis. NADA de rosto gigante em primeiro plano tapando a cena, personagem cortado pela borda ou alguém de costas/de nuca na frente (erros do pano, controle, levantou e dente).
+2. **A câmera mostra QUEM ESTÁ FALANDO durante a fala inteira.** Nunca cortar no meio de uma frase nem mostrar o ouvinte de boca aberta enquanto o outro fala (no dente e no levantou o Lucas aparecia "falando" a fala do pai/Pedro). Corte só entre falas.
+3. **No máximo 2 cortes nos 3 primeiros segundos.** A praia tem 1 corte em 1,4s. Três cortes em 1,5s confundem antes de a pessoa entender a cena.
+4. **Primeira fala = pedido ou pergunta do filho** que deixa a pessoa curiosa pela resposta ("Mãe, posso entrar no mar?"), e a frase famosa vem como resposta até 1,5s, em plano médio de quem responde. Grito solto no quadro 0 sem pergunta não segura.
+5. **Closes com respiro**: cabeça inteira dentro do quadro, abaixo do título; nada de rosto cortado pela borda ou pelo título; close extremo (só o rosto enchendo a tela) proibido.
+6. **Título em no máximo 2 linhas curtas**, sem cobrir cabeça.
+7. **Ritmo dos 3 primeiros segundos calmo e legível**; a agitação vem depois.
 
 ## SISTEMA DE LOOP (03/12: retenção abaixo da média; obrigatório em todo vídeo)
 
