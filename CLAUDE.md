@@ -114,14 +114,13 @@ Os últimos roteiros repetiram o mesmo esqueleto: frase-chave 3 vezes, escalada,
 
 **13/12 (MaAn): o visual atual (cenários, roupas, título, enquadramentos, cores) fica como está.** Não mude o estilo dos vídeos. Quando pedir animação melhor, melhore só o movimento dos personagens (gestos, expressões, boca, andar, reações), dentro do estilo e dos modelos de sempre.
 
-**17/12: POR QUE OS GANCHOS PIORARAM (análise quadro a quadro dos 7 últimos x "Mãe na praia").** Regras que valem acima das anteriores:
-1. **Quadro 0 ABERTO como a praia**: os dois personagens inteiros (da cabeça ao pé), de frente, lado a lado, com o lugar e o objeto visíveis. NADA de rosto gigante em primeiro plano tapando a cena, personagem cortado pela borda ou alguém de costas/de nuca na frente (erros do pano, controle, levantou e dente).
-2. **A câmera mostra QUEM ESTÁ FALANDO durante a fala inteira.** Nunca cortar no meio de uma frase nem mostrar o ouvinte de boca aberta enquanto o outro fala (no dente e no levantou o Lucas aparecia "falando" a fala do pai/Pedro). Corte só entre falas.
-3. **No máximo 2 cortes nos 3 primeiros segundos.** A praia tem 1 corte em 1,4s. Três cortes em 1,5s confundem antes de a pessoa entender a cena.
-4. **Primeira fala = pedido ou pergunta do filho** que deixa a pessoa curiosa pela resposta ("Mãe, posso entrar no mar?"), e a frase famosa vem como resposta até 1,5s, em plano médio de quem responde. Grito solto no quadro 0 sem pergunta não segura.
-5. **Closes com respiro**: cabeça inteira dentro do quadro, abaixo do título; nada de rosto cortado pela borda ou pelo título; close extremo (só o rosto enchendo a tela) proibido.
-6. **Título em no máximo 2 linhas curtas**, sem cobrir cabeça.
-7. **Ritmo dos 3 primeiros segundos calmo e legível**; a agitação vem depois.
+**17/12 (corrigido à noite com os números da semana, Windsor 7 dias).** Os que foram bem: "Perdido na feira" 1,07M (119% visualizado), "Mãe quando você tá descalço" 752 mil (108%), "Sorvete no freezer" 671 mil (117%), "Celular debaixo da coberta" 423 mil (117%). Os que foram mal: "Vai perder a fome!" e "Levantou, perdeu o lugar!". A regra de "abertura calma com pedido" que entrou à tarde ERROU e foi retirada. O que separa os dois grupos:
+1. **Quadro 0 no AUGE de um flagrante ou de uma descoberta**: o Lucas levantando o pote de sorvete eufórico (todo mundo já sabe que é feijão), o rosto iluminado pelo celular com a mãe na porta, o pé descalço com a mãe apontando, o Lucas perdido na multidão. A pessoa sabe na hora o que vai acontecer e fica para ver. Pedido calmo com resposta previsível ("posso comer bolacha?" / "vai perder a fome") não prende.
+2. **Rosto do protagonista legível e com emoção no pico** (euforia, susto, culpa) + o OBJETO do conflito bem visível no mesmo quadro (pote, celular, chinelo). Pode ser plano médio com o rosto grande, desde que a cabeça esteja inteira e nada tape.
+3. **Proibido**: personagem cortado pela borda ou de nuca em primeiro plano tapando quem fala (erro do "Levantou"), plano aberto parado com todo mundo duro (erro do "Vai perder a fome").
+4. **A câmera mostra quem está falando durante a fala inteira**; corte só entre falas; nunca o ouvinte "falando" a fala do outro.
+5. **Closes com a cabeça inteira**, abaixo do título; nada de close extremo de rosto enchendo a tela.
+6. **O tema precisa ter algo em jogo**: um flagrante, uma descoberta, uma mentira que vai ser pega. Disputa pequena sem surpresa (lugar no sofá) e "não pode / tá bom" não seguram.
 
 ## SISTEMA DE LOOP (03/12: retenção abaixo da média; obrigatório em todo vídeo)
 
