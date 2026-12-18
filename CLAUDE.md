@@ -66,7 +66,7 @@ Varie também o lugar (casa, rua, escola, casa da vó, carro, praia) e o elenco 
   2. **ElevenLabs Sound Effects** (`motor/sfx_eleven.py`, precisa de ELEVENLABS_API_KEY e acesso a api.elevenlabs.io): para sons muito específicos que não existirem no catálogo. Esses podem ficar em `sfx/lib/` e ser reaproveitados.
   3. Arquivos que o MaAn mandar.
   Mixe no sfx.py do vídeo com fade de 10 ms e sincronia no quadro exato da ação. Ambiente de fundo também real (sala, rua, escola), em loop sem emenda. Se a rede bloquear o download, avise o MaAn com o domínio bloqueado.
-- **Postagem**: 1 a 2 Shorts por dia, entre 12h e 16h ou perto das 19h, nunca vários colados.
+- **Postagem**: 1 Short por dia (teste desde 18/12), entre 12h e 16h ou perto das 19h.
 
 ## ROTAÇÃO DE ESTRUTURA (04/12: "evite sempre o mesmo padrão, satura")
 
@@ -121,6 +121,11 @@ Os últimos roteiros repetiram o mesmo esqueleto: frase-chave 3 vezes, escalada,
 4. **A câmera mostra quem está falando durante a fala inteira**; corte só entre falas; nunca o ouvinte "falando" a fala do outro.
 5. **Closes com a cabeça inteira**, abaixo do título; nada de close extremo de rosto enchendo a tela.
 6. **O tema precisa ter algo em jogo**: um flagrante, uma descoberta, uma mentira que vai ser pega. Disputa pequena sem surpresa (lugar no sofá) e "não pode / tá bom" não seguram.
+
+**18/12 (Studio): o problema recente é ALCANCE e cansaço do público fiel, não retenção.** "Vai perder a fome!" segurou 75,24% (acima do típico) e "Todo dono da bola" 77,10% nas 2 primeiras horas, mas o alcance ficou abaixo. Espectadores frequentes assistiram só 13s ("fome") e 4s ("controle"), contra 24s dos novos: quem já segue o canal reconhece o mesmo estilo e passa.
+- **Postagem: 1 Short por dia** (teste), no mesmo horário, em vez de 2.
+- **Cada vídeo precisa parecer diferente do anterior já no quadro 0**: outro lugar (rua, praia, feira, escola, carro, casa da vó), outra hora do dia, outro protagonista e outro tipo de plano de abertura. Evitar dois vídeos seguidos na cozinha/sala com mãe e Lucas.
+- Formatos variados entre si (mania de amigo, grupo, flagrante, descoberta, frase em rodadas), nunca o mesmo dois dias seguidos.
 
 ## SISTEMA DE LOOP (03/12: retenção abaixo da média; obrigatório em todo vídeo)
 
