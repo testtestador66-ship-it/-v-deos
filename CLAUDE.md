@@ -127,6 +127,11 @@ Os últimos roteiros repetiram o mesmo esqueleto: frase-chave 3 vezes, escalada,
 - **Cada vídeo precisa parecer diferente do anterior já no quadro 0**: outro lugar (rua, praia, feira, escola, carro, casa da vó), outra hora do dia, outro protagonista e outro tipo de plano de abertura. Evitar dois vídeos seguidos na cozinha/sala com mãe e Lucas.
 - Formatos variados entre si (mania de amigo, grupo, flagrante, descoberta, frase em rodadas), nunca o mesmo dois dias seguidos.
 
+**19/12 (Studio, 4h de "A sala quando bate o sinal"): gancho ótimo (78,40% continuaram, acima do típico), mas 102,4% visualizado (típico 106 a 109%).** Houve um buraco de quase 4s no meio (do pedido do banheiro, aos 7 a 9s, até "vou apagar", aos 13s). Regras:
+- **Meio enxuto**: nunca mais de 1,5s sem fala ou piada; uma piada a cada 3s até a virada. Ação sem fala (copiar, olhar o relógio) só em plano de até 1s.
+- **A virada chega até 16s** e o vídeo acaba logo depois (22 a 24s).
+- **Loop**: a última fala termina e o corte vem em até 0,2s; o último quadro tem o mesmo enquadramento e a mesma pose do quadro 0, para o recomeço parecer continuação.
+
 ## SISTEMA DE LOOP (03/12: retenção abaixo da média; obrigatório em todo vídeo)
 
 **Retenção por vídeo (Windsor, 03/12):** novela 128% (28,6s), Já vou 126% (27,5s), Na volta 125% (26,9s), Vamos ver 116% (24s), vó chega 115% (32s), vou chamar seu pai 114% (28,6s), todo mundo 112% (28s), madrugada 108% (28,5s). Abaixo de 90%: mãe no fim de semana 84% (35s), pai quando algo quebra 84% (34s), DVD 77% (39s). Conclusão: vídeo curto (22 a 26s), uma situação só, piada a cada 3 a 4s, loop.
