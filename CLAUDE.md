@@ -132,6 +132,10 @@ Os últimos roteiros repetiram o mesmo esqueleto: frase-chave 3 vezes, escalada,
 - **A virada chega até 16s** e o vídeo acaba logo depois (22 a 24s).
 - **Loop**: a última fala termina e o corte vem em até 0,2s; o último quadro tem o mesmo enquadramento e a mesma pose do quadro 0, para o recomeço parecer continuação.
 
+**20/12 (Studio, 3h de "Bola dentro de casa"): retenção boa (72,9% continuaram, 111% visualizado), alcance baixo (15 mil em 2h, típico 43 a 57 mil).** O título só descrevia a situação, sem tensão, e a primeira fala ("Segura, Pedro!") não identifica nada sozinha. Regras:
+- **Título com a FRASE do conflito** quando ela existir, de preferência a proibição ou bronca famosa do adulto: "Mãe: 'Não joga bola dentro de casa!'" em vez de "Bola dentro de casa". Título só de situação apenas quando a situação já é um meme sozinha ("Sorvete no freezer", "Perdido na feira").
+- **A primeira fala carrega a identificação**: se o quadro 0 é a ação (chute), a frase famosa entra logo em seguida (até 1s), de preferência gritada de fora ("NÃO JOGA BOLA DENTRO DE CASA!" da mãe no quintal) junto com o chute.
+
 ## SISTEMA DE LOOP (03/12: retenção abaixo da média; obrigatório em todo vídeo)
 
 **Retenção por vídeo (Windsor, 03/12):** novela 128% (28,6s), Já vou 126% (27,5s), Na volta 125% (26,9s), Vamos ver 116% (24s), vó chega 115% (32s), vou chamar seu pai 114% (28,6s), todo mundo 112% (28s), madrugada 108% (28,5s). Abaixo de 90%: mãe no fim de semana 84% (35s), pai quando algo quebra 84% (34s), DVD 77% (39s). Conclusão: vídeo curto (22 a 26s), uma situação só, piada a cada 3 a 4s, loop.
