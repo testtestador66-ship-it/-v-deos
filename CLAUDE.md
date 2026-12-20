@@ -136,6 +136,10 @@ Os últimos roteiros repetiram o mesmo esqueleto: frase-chave 3 vezes, escalada,
 - **Título com a FRASE do conflito** quando ela existir, de preferência a proibição ou bronca famosa do adulto: "Mãe: 'Não joga bola dentro de casa!'" em vez de "Bola dentro de casa". Título só de situação apenas quando a situação já é um meme sozinha ("Sorvete no freezer", "Perdido na feira").
 - **A primeira fala carrega a identificação**: se o quadro 0 é a ação (chute), a frase famosa entra logo em seguida (até 1s), de preferência gritada de fora ("NÃO JOGA BOLA DENTRO DE CASA!" da mãe no quintal) junto com o chute.
 
+**20/12 à noite (8h de "Bola dentro de casa"): 114% visualizado (acima do típico) e 73,4% continuaram, mas só 39 mil views (típico 85 a 278 mil) e 268 likes (típico 580 a 1.800).** O loop e a história seguram; faltou alcance (título sem tensão, ver acima) e RECOMPENSA no fim: "um culpa o outro" é esperado e não dá vontade de curtir nem mandar para alguém.
+- **A virada precisa surpreender**: algo que a pessoa não previu e que dá vontade de marcar alguém ("é igualzinho meu irmão"). Ex.: quem levou a culpa no fim não é quem a gente esperava; o adulto revela que fazia o mesmo; a mentira é desmontada por um detalhe bobo.
+- Antes de fechar o roteiro, teste: "a virada é previsível pelo título?" Se sim, troque.
+
 ## SISTEMA DE LOOP (03/12: retenção abaixo da média; obrigatório em todo vídeo)
 
 **Retenção por vídeo (Windsor, 03/12):** novela 128% (28,6s), Já vou 126% (27,5s), Na volta 125% (26,9s), Vamos ver 116% (24s), vó chega 115% (32s), vou chamar seu pai 114% (28,6s), todo mundo 112% (28s), madrugada 108% (28,5s). Abaixo de 90%: mãe no fim de semana 84% (35s), pai quando algo quebra 84% (34s), DVD 77% (39s). Conclusão: vídeo curto (22 a 26s), uma situação só, piada a cada 3 a 4s, loop.
