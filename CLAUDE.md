@@ -140,6 +140,11 @@ Os últimos roteiros repetiram o mesmo esqueleto: frase-chave 3 vezes, escalada,
 - **A virada precisa surpreender**: algo que a pessoa não previu e que dá vontade de marcar alguém ("é igualzinho meu irmão"). Ex.: quem levou a culpa no fim não é quem a gente esperava; o adulto revela que fazia o mesmo; a mentira é desmontada por um detalhe bobo.
 - Antes de fechar o roteiro, teste: "a virada é previsível pelo título?" Se sim, troque.
 
+**21/12 (Studio, 3 primeiras horas dos 5 últimos): "Sinal" 78,5%, "Dono da bola" 77,6%, "Vai perder a fome" 78,0% continuaram x "Mãe no mercado: 'já volto!'" 72,9% e "Bola dentro de casa" 73,4%.** Visualizado bom em todos (105 a 121%). Canal em alta: 52,6 mi em 28 dias (+278%).
+- Os três de 78% abriam com a FRASE de autoridade reconhecível já no 0,0s ("O sinal é pra mim, não pra vocês!", a bronca da mãe). Os de 73% abriam com ação ou fala que não identifica nada sozinha. **A primeira fala no 0,0s é a frase que todo mundo já ouviu**, mesmo quando o quadro 0 é uma ação.
+- **Não repetir objeto ou tema na mesma semana** (dois de bola em 2 dias derrubou o segundo). Confira os 7 últimos títulos antes de escolher.
+- **Alternar o foco**: no máximo 2 vídeos de mãe seguidos; o próximo é com outro protagonista (pai, vó, irmãos, amigos, professora, Seu Jorge).
+
 ## SISTEMA DE LOOP (03/12: retenção abaixo da média; obrigatório em todo vídeo)
 
 **Retenção por vídeo (Windsor, 03/12):** novela 128% (28,6s), Já vou 126% (27,5s), Na volta 125% (26,9s), Vamos ver 116% (24s), vó chega 115% (32s), vou chamar seu pai 114% (28,6s), todo mundo 112% (28s), madrugada 108% (28,5s). Abaixo de 90%: mãe no fim de semana 84% (35s), pai quando algo quebra 84% (34s), DVD 77% (39s). Conclusão: vídeo curto (22 a 26s), uma situação só, piada a cada 3 a 4s, loop.
