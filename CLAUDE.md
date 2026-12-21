@@ -6,9 +6,29 @@ Ele guarda o motor de renderização, os exemplos e os vídeos finais (pasta `vi
 O dono do canal é o MaAn. Fale sempre em português do Brasil, direto e curto, sem travessões (—).
 
 
+## CURTIDAS E COMENTÁRIOS (21/12, vale acima de tudo que contrariar isto)
+
+Medido nos 2.172 comentários e nas curtidas dos últimos 28 dias (Windsor).
+
+**Comentários por 10 mil views (total do vídeo):** moletom 4,8; segredo 3,8; sala sem professora 2,1; careca 2,1; vacina 1,2 | novela 0,5; praia 0,4; dono da bola 0,4; sorvete 0,1; feira 0,1. Ter muitas views não traz comentário: o que traz é o roteiro. Os campeões têm uma destas 3 coisas:
+1. **Bordão para imitar**: uma fala curta, estranha ou gritada, que a pessoa copia no comentário ("OLHA O PASTEL, 2 POR 5!", "CARECAAA!", "deixa eu passar a mão", "o Pedro dorme de chupeta!"). Todo roteiro traz 1 bordão de 2 a 5 palavras, dito 2 vezes, de preferência por um personagem secundário.
+2. **"Qual deles é você?"**: 3 ou mais personagens reagindo cada um de um jeito à mesma situação (vacina: o que chora, o que foge, o corajoso). A pessoa comenta qual ela era. Usar em pelo menos 1 a cada 3 vídeos.
+3. **Resposta que muda de casa para casa**: um limite, número ou regra que cada família tem diferente (praia: "a minha deixava até a barriga"). A frase central precisa ter essa medida.
+
+**Pergunta:** "Sua mãe também fazia isso?" e "Quem aí já...?" quase não têm resposta, porque só cabe "sim". A pergunta precisa ser respondida com UMA palavra ou número e ter lados: "Até onde sua mãe deixava?", "Você era o 1, o 2 ou o 3?". Uma pergunta por vídeo, igual na caixa, na descrição e no comentário fixado. Todo prompt entrega também: descrição com a pergunta na 1ª linha e o texto do comentário fixado.
+
+**Curtidas:** caíram de 14,2 para 12,5 por mil visualizações intencionais (vídeos de 24 a 30/11 x 14 a 19/12). As maiores taxas (já vou 16,3; pede dinheiro 15,9; dono da bola 15,4; futebol de rua 15,3; vacina 15,1) têm um injustiçado por quem a pessoa torce e um troco no final. As menores (nota boa 10,4; xarope 10,7) terminam com o adulto ganhando ou sem troco. Regra: o Lucas (ou quem sofreu) ganha alguma coisa no fim, mesmo pequena.
+- Nunca pedir curtida na tela ou na fala.
+- "O outro faz igual" (pai, mãe ou irmão repete o erro, papéis trocados no último plano) foi a virada de quase todos os vídeos de dezembro e está GASTA. No máximo 1 a cada 4 vídeos.
+
+**Erros de continuidade que o público apontou:**
+- **Pedro mudou de cor e de cabelo entre os vídeos.** Fixo daqui em diante: pele `#e8b48a` (mais clara que a do Lucas), cabelo castanho liso `#4a2a1a`, camiseta verde. Lucas: pele `#c98a5a`, cabelo preto, camiseta vermelha. Conferir os dois lado a lado no grid.
+- **A capa de crochê do sofá parece teia de aranha.** Não usar mais; trocar por manta listrada ou almofadas.
+- Em cena de escola, TODOS os alunos de uniforme, inclusive o Lucas.
+
 ## FÓRMULA POXEL (leia primeiro)
 
-**01/12: VOLTAR AO JEITO DE ANTES.** A média caiu de 300 mil para menos de 100 mil depois de 26/11, quando entraram regras rígidas (molde de 3 rodadas, 20 a 25s, final cortado em 0,5s), horários de postagem aleatórios e postagem automática pelo Metricool. Volta: vídeos de 22 a 26s (ver item 8), humor natural, desfecho que respira, variedade de formatos, e o MaAn posta direto pelo app do YouTube. Use as regras abaixo como guia, não como molde.
+**01/12: VOLTAR AO JEITO DE ANTES.** A média caiu de 300 mil para menos de 100 mil depois de 26/11, quando entraram regras rígidas (molde de 3 rodadas, 20 a 25s, final cortado em 0,5s), horários de postagem aleatórios e postagem automática pelo Metricool. Volta: vídeos de 22 a 26s (ver item 8), humor natural, variedade de formatos, e o MaAn posta direto pelo app do YouTube. Use as regras abaixo como guia, não como molde.
 
 Tirada de todos os vídeos do canal (views de 28 dias e primeiras 18h, nov/2026).
 
@@ -17,14 +37,14 @@ Tirada de todos os vídeos do canal (views de 28 dias e primeiras 18h, nov/2026)
 2. **Frase famosa da mãe (ou do pai/vó) no título**, entre aspas: "Toda mãe: '<frase>'". Ou "Todo/Toda <pessoa> quando...", "A sala quando...", "Aquele amigo que...".
 3. **Escalada**: a situação vai piorando de forma crescente e natural (não precisa ser sempre 3 rodadas da mesma frase).
 4. **Virada com hipocrisia ou vingança**: o adulto faz o que proibia, ou o filho usa a frase contra ele, ou outro da casa faz igual.
-5. **Loop leve** ligando o fim ao começo quando couber, e um **desfecho que respira 1 a 2s** (a reação final precisa ter tempo de ser vista).
+5. **Loop leve** ligando o fim ao começo quando couber, com a reação final visível antes do corte seco (ver SISTEMA DE LOOP).
 6. **Frame 0 com a situação clara**: o filho pedindo, o objeto do pedido visível, primeira fala antes de 0,3s.
 7. **Visual caprichado e real**: cenário brasileiro cheio e colorido (cozinha de piso xadrez, rua com lojas e calçada de pedra portuguesa, sala com novela na TV), câmera acompanhando a ação, metade dos planos abertos, imagem clara.
 8. **22 a 26 segundos (alvo 24s).** YouTube Studio (03/12): os maiores virais têm 22 a 27s e 115 a 127% de retenção; "Arruma esse quarto" com 34s caiu para 86%. Antes disso, pela conta do Windsor: Dados reais de retenção (03/12): os 3 vídeos acima de 124% visualizado (novela 128%, Já vou 126%, Na volta 125%) têm 27 a 29s; os abaixo de 90% (fim de semana, pai quando quebra, DVD) têm 34 a 40s.
 9. **Humor natural, sem forçar**, sem contadores na tela, e uma pergunta leve no final para puxar comentário.
 
 
-**Ritmo (pedido do MaAn em 02/12): cortes rápidos, frenético na medida.** Algo novo a cada 1 a 1,5s (corte, punch-in, objeto entrando, expressão mudando). Plano de 0,6 a 1,5s, nunca abaixo de 0,5s (o olho precisa ler a ação) e nunca acima de 2,5s (só o final). Câmera sempre com movimento leve (push-in ou deriva lenta). Som em cada corte. Respiro curto de 0,8 a 1s depois de cada piada antes do próximo corte.
+**Ritmo (pedido do MaAn em 02/12): cortes rápidos, frenético na medida.** Algo novo a cada 1 a 1,5s (corte, punch-in, objeto entrando, expressão mudando). Plano de 0,6 a 1,5s, nunca abaixo de 0,5s (o olho precisa ler a ação) e nunca acima de 2,5s (só o final). Câmera sempre com movimento leve (push-in ou deriva lenta). Som em cada corte. Respiro de até 0,5s depois de cada piada.
 
 **NÃO REPETIR TEMAS (03/12).** Antes de escrever, compare com TODOS os títulos do canal (Windsor) e com o historico.md. Não pode repetir: o tema, o objeto central (geladeira, telefone, videogame com mãe), nem o tipo de virada já usado. Viradas já gastas: mãe comendo escondida (tem comida em casa, festa), mãe/pai fazendo o que proibiu no mesmo lugar, "era sábado". Varie também quem é o foco: nem todo vídeo é sobre a mãe (irmãos, amigos, pai, vó, turma, vizinhos).
 
@@ -59,7 +79,7 @@ Varie também o lugar (casa, rua, escola, casa da vó, carro, praia) e o elenco 
 - **Começar no auge**: o quadro 0 já mostra o conflito acontecendo (não a preparação dele).
 - **Fadiga de formato**: vários "Toda mãe / Todo pai" seguidos fazem o público prever a piada. Alterne: grupo/escola ("A sala quando..."), amigos, irmãos. **Sem continuações** (o MaAn não quer "... 2", 04/12): sempre tema novo. Nunca dois títulos seguidos com a mesma abertura.
 - **Títulos diretos (04/12, pedido do MaAn)**: os mais vistos têm 3 a 6 palavras e a identificação vem na primeira palavra: "Toda mãe vendo novela", "Beber água de madrugada", "A sala quando a professora sai", "Toda mãe: 'vou chamar seu pai!'". Formato: QUEM + SITUAÇÃO ou QUEM + 'FRASE'. Nada de título comprido, explicativo ou com duas ideias.
-- **Quadro 0 é a capa do vídeo** (o feed mostra ele parado antes de tocar): plano aberto e limpo, o rosto de quem fala grande na metade de cima, expressão exagerada já no pico, o objeto do conflito grande e no centro, cores fortes com contraste, algo já em movimento (objeto caindo, braço no ar), push-in rápido de 110% para 100% nos primeiros 0,4s. Nada cobrindo rosto, título ou objeto.
+- **Quadro 0 é a capa do vídeo** (o feed mostra ele parado antes de tocar): plano limpo, o rosto do protagonista legível e inteiro (sem tapar a cena, ver 17/12), expressão exagerada já no pico, o objeto do conflito grande e no centro, cores fortes com contraste, algo já em movimento (objeto caindo, braço no ar), push-in rápido de 110% para 100% nos primeiros 0,4s. Nada cobrindo rosto, título ou objeto.
 - **Desafio no início (05/12, pedido do MaAn)**: nos primeiros 2,5s, logo abaixo do título, um texto curto de 3 a 7 palavras que dá ao público uma TAREFA que só se resolve no final e que pede um comentário (ex.: "Qual confissão foi a pior? 👇", "Repara no que a mãe esconde 👀", "Quem tem razão: o pai ou o Lucas?"). Nunca "espera o final" nem promessa vazia: o desafio tem que se cumprir no vídeo. Entra com pop junto com a primeira fala e sai sem fade aos 2,5s. Em vídeos com esse desafio, não use a caixa de pergunta da virada.
 - **Efeitos sonoros REAIS (05/12)**: nada de som sintetizado com numpy (bipe, chiado). Ordem de preferência:
   1. **Conector Higgsfield (catálogo Epidemic Sound, sons profissionais gravados)**: `search_sound_effects` com a descrição em inglês, escolha pelo título e duração, `download_sound_effect` (qualidade normal) e baixe o link com curl. Licença: um download vale para UM vídeo; baixe de novo em cada vídeo novo, NÃO guarde esses arquivos em sfx/lib e não faça commit deles. Corte o trecho útil com ffmpeg.
@@ -122,7 +142,7 @@ Os últimos roteiros repetiram o mesmo esqueleto: frase-chave 3 vezes, escalada,
 5. **Closes com a cabeça inteira**, abaixo do título; nada de close extremo de rosto enchendo a tela.
 6. **O tema precisa ter algo em jogo**: um flagrante, uma descoberta, uma mentira que vai ser pega. Disputa pequena sem surpresa (lugar no sofá) e "não pode / tá bom" não seguram.
 
-**18/12 (Studio): o problema recente é ALCANCE e cansaço do público fiel, não retenção.** "Vai perder a fome!" segurou 75,24% (acima do típico) e "Todo dono da bola" 77,10% nas 2 primeiras horas, mas o alcance ficou abaixo. Espectadores frequentes assistiram só 13s ("fome") e 4s ("controle"), contra 24s dos novos: quem já segue o canal reconhece o mesmo estilo e passa.
+**18/12 (Studio): o problema recente é ALCANCE e cansaço do público fiel, não retenção.** "Vai perder a fome!" segurou 75,24% (acima do típico) e "Todo dono da bola" 77,10% nas 2 primeiras horas, mas o alcance ficou abaixo. Espectadores frequentes assistiram só 13s ("fome") e 4s ("controle"), contra 24s dos novos: quem já segue o canal reconhece o mesmo estilo e passa. (Correção de 21/12: inscritos são só 2,9% das views, então isso pesa pouco no alcance; 97% de quem vê não é inscrito.)
 - **Postagem: 1 Short por dia** (teste), no mesmo horário, em vez de 2.
 - **Cada vídeo precisa parecer diferente do anterior já no quadro 0**: outro lugar (rua, praia, feira, escola, carro, casa da vó), outra hora do dia, outro protagonista e outro tipo de plano de abertura. Evitar dois vídeos seguidos na cozinha/sala com mãe e Lucas.
 - Formatos variados entre si (mania de amigo, grupo, flagrante, descoberta, frase em rodadas), nunca o mesmo dois dias seguidos.
@@ -154,11 +174,11 @@ Objetivo: a pessoa não perceber onde o vídeo recomeça (meta: acima de 120% vi
 2. **Ponte de fala**: a última fala repete ou puxa a primeira (ex.: termina com o filho dizendo a frase da mãe; recomeça com a mãe dizendo a mesma frase).
 3. **Primeira fala em 0,0 a 0,2s**, sem respiro antes. Nos 3 primeiros segundos acontecem pelo menos 3 coisas (fala, ação, reação).
 4. **Final (13/12, Studio)**: corte SECO no pico da última reação ou fala, no máximo 0,3s depois da última sílaba, com o personagem ainda em movimento. Sem respiro, sem fade, sem tela preta, sem outro.
-5. **Pergunta para comentário**: aparece por 1,5s no meio da virada, não no último segundo (a caixa no fim avisa que acabou e a pessoa arrasta). A mesma pergunta vai na descrição.
+5. **Pergunta para comentário**: aparece por 1,5s no meio da virada, não no último segundo (a caixa no fim avisa que acabou e a pessoa arrasta). A mesma pergunta vai na descrição e no comentário fixado (ver CURTIDAS E COMENTÁRIOS para o tipo de pergunta).
 6. **Som contínuo**: música e som ambiente sem fade no fim nem no começo; a música tem duração em compassos inteiros para emendar; o ambiente dos últimos 0,3s é o mesmo dos primeiros 0,3s.
 7. **Teste obrigatório**: `bash /home/claude/-v-deos/motor/loop_test.sh final.mp4` e olhar `loop_seam.jpg`. Se der para ver onde recomeça (pulo de cenário, de luz, de volume ou silêncio), corrija.
 
-## Fluxo de cada execução agendada (2 shorts por dia)
+## Fluxo de cada execução agendada (1 short por dia)
 
 0. **Ver o que já está agendado**: rode getScheduledPosts no Metricool (blogId `8384272`, dia de hoje). Se 12:00 e/ou 19:00 já tiverem post, faça só os vídeos dos horários livres. Se os dois estiverem ocupados, avise o MaAn e pare.
 
