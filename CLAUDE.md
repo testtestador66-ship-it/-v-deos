@@ -166,7 +166,7 @@ Os últimos roteiros repetiram o mesmo esqueleto: frase-chave 3 vezes, escalada,
 - **Alternar o foco**: no máximo 2 vídeos de mãe seguidos; o próximo é com outro protagonista (pai, vó, irmãos, amigos, professora, Seu Jorge).
 
 **22/12 (mesmo dia: "Tia, o Lucas pode brincar?" 359 mil em cerca de 9h x "Engolir semente de melancia" 35 mil em cerca de 4h30, com mais gente pulando).** Comparação das aberturas (causas prováveis, não provadas):
-- **Melancia:** o primeiro plano ficou 2,2s sem corte, com os dois quase parados e a mesma cara. O problema (engolir a semente) já tinha acontecido fora da tela. **Tia:** 4 crianças com reações diferentes, corte em 1,6s para a mãe brava com uma frase que todo mundo já ouviu, e uma consequência clara ("tá de castigo!").
+- **Melancia:** o primeiro plano ficou 2,2s sem corte, com os dois quase parados e a mesma cara. O problema (engolir a semente) já tinha acontecido fora da tela. **Tia:** 4 crianças com reações diferentes, corte em 1,7s para a mãe brava com uma frase que todo mundo já ouviu, e uma consequência clara ("tá de castigo!").
 - **O quadro 0 mostra o ACONTECIMENTO, não a conversa sobre ele.** Ex.: o Lucas engole e arregala os olhos no quadro 0, e a frase do outro entra por cima.
 - **Primeiro corte até 1,0s, conferido no arquivo final.** Se a primeira fala for mais longa, dividir em 2 planos (quem fala, depois quem ouve), ou encurtar a fala para até 5 palavras.
 - **Título com a frase do conflito** ("Vai nascer na sua barriga!"), não a descrição da situação.
