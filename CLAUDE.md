@@ -175,6 +175,12 @@ Os últimos roteiros repetiram o mesmo esqueleto: frase-chave 3 vezes, escalada,
 
 **24/12: "Pai no carro: 'Quem soltou?!'" fez 460 mil em cerca de 22h (melancia: 55 mil em 1 dia e meio).** Repetir os princípios, não o tema: o acontecimento no quadro 0 junto com a frase conhecida no título, primeiro corte até 1,0s, vários personagens com reações diferentes, virada que não dá para prever e última fala que puxa a primeira. Os comentários seguem baixos (0,3 por 10 mil views).
 
+**24/12 à noite: "Mãe na lição: 'Sete vezes oito?!'" foi mal em alcance: 43 mil em 8h30.** Quem viu gostou: 9,9 curtidas por mil views (Tia 7,1; carro 6,2) e 2,1 comentários por 10 mil (os dois ficam entre 0,2 e 0,3). A piada e a pergunta funcionaram, o vídeo não foi distribuído. Causas prováveis, não provadas:
+- **Turma x dupla no quadro 0 (vídeos de 18 a 24/12):** com turma ou família inteira (Tia 801 mil, carro 636 mil, dono da bola 621 mil, sinal 288 mil) x com 1 ou 2 em destaque (mercado 144 mil, melancia 58 mil, bola em casa 57 mil, lição 43 mil). Amostra pequena, e antes disso duplas já viralizaram (sorvete, celular). Teste: os próximos 3 vídeos abrem com 4 ou mais personagens, cada um com uma reação.
+- **Mãe e Lucas dentro de casa:** pausar por pelo menos 5 vídeos. Preferir rua, recreio, carro, praia, quadra.
+- **Postagem:** saiu 24h depois do "Pai no carro", que ainda subia, e na véspera de Natal. Evitar dia de festa.
+- **Pergunta com resposta exata** ("Qual conta você nunca decorou?") e um erro que o público quer corrigir: manter.
+
 ## SISTEMA DE LOOP (03/12: retenção abaixo da média; obrigatório em todo vídeo)
 
 **Retenção por vídeo (Windsor, 03/12):** novela 128% (28,6s), Já vou 126% (27,5s), Na volta 125% (26,9s), Vamos ver 116% (24s), vó chega 115% (32s), vou chamar seu pai 114% (28,6s), todo mundo 112% (28s), madrugada 108% (28,5s). Abaixo de 90%: mãe no fim de semana 84% (35s), pai quando algo quebra 84% (34s), DVD 77% (39s). Conclusão: vídeo curto (22 a 26s), uma situação só, piada a cada 3 a 4s, loop.
