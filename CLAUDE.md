@@ -173,6 +173,8 @@ Os últimos roteiros repetiram o mesmo esqueleto: frase-chave 3 vezes, escalada,
 - **Um Short por dia de verdade.** O segundo saiu 5h depois de um que estava subindo. Se o primeiro estiver acima do típico, guardar o segundo para o dia seguinte.
 - **O que funcionou e fica:** a pergunta "Que mentira te contaram quando criança?" rendeu 4,2 comentários por 10 mil views, contra 0,3 do "Tia". Pergunta que pede uma lembrança específica funciona.
 
+**24/12: "Pai no carro: 'Quem soltou?!'" fez 460 mil em cerca de 22h (melancia: 55 mil em 1 dia e meio).** Repetir os princípios, não o tema: o acontecimento no quadro 0 junto com a frase conhecida no título, primeiro corte até 1,0s, vários personagens com reações diferentes, virada que não dá para prever e última fala que puxa a primeira. Os comentários seguem baixos (0,3 por 10 mil views).
+
 ## SISTEMA DE LOOP (03/12: retenção abaixo da média; obrigatório em todo vídeo)
 
 **Retenção por vídeo (Windsor, 03/12):** novela 128% (28,6s), Já vou 126% (27,5s), Na volta 125% (26,9s), Vamos ver 116% (24s), vó chega 115% (32s), vou chamar seu pai 114% (28,6s), todo mundo 112% (28s), madrugada 108% (28,5s). Abaixo de 90%: mãe no fim de semana 84% (35s), pai quando algo quebra 84% (34s), DVD 77% (39s). Conclusão: vídeo curto (22 a 26s), uma situação só, piada a cada 3 a 4s, loop.
