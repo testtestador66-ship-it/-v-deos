@@ -181,6 +181,8 @@ Os últimos roteiros repetiram o mesmo esqueleto: frase-chave 3 vezes, escalada,
 - **Postagem:** saiu 24h depois do "Pai no carro", que ainda subia, e na véspera de Natal. Evitar dia de festa.
 - **Pergunta com resposta exata** ("Qual conta você nunca decorou?") e um erro que o público quer corrigir: manter.
 
+**26/12: "Presente de Natal: 'É roupa!'" fez 461 mil em cerca de 22h, o mesmo ritmo do "Pai no carro".** Abriu com 6 personagens. Desde 18/12, os 5 vídeos que abrem com turma ou família inteira passaram de 290 mil e os 4 com 1 ou 2 em destaque ficaram abaixo de 155 mil. Continuar abrindo com 4 ou mais personagens reagindo cada um de um jeito, variando lugar e mecânica.
+
 ## SISTEMA DE LOOP (03/12: retenção abaixo da média; obrigatório em todo vídeo)
 
 **Retenção por vídeo (Windsor, 03/12):** novela 128% (28,6s), Já vou 126% (27,5s), Na volta 125% (26,9s), Vamos ver 116% (24s), vó chega 115% (32s), vou chamar seu pai 114% (28,6s), todo mundo 112% (28s), madrugada 108% (28,5s). Abaixo de 90%: mãe no fim de semana 84% (35s), pai quando algo quebra 84% (34s), DVD 77% (39s). Conclusão: vídeo curto (22 a 26s), uma situação só, piada a cada 3 a 4s, loop.
