@@ -189,6 +189,12 @@ Os últimos roteiros repetiram o mesmo esqueleto: frase-chave 3 vezes, escalada,
 - **Teste antes de escrever:** lendo só a frase do título, sem a situação, a pessoa já sabe quem fala e onde? Se não, trocar o tema.
 - Os 5 comentários mostram que "Você tocava ou só corria?" foi fraca. Preferir pergunta de lembrança específica.
 
+**27/12 à tarde: "Tio: 'É pavê ou pacumê?!'" fez 13 mil em 4h15, a pior largada recente (melancia: 35 mil em 4h30).** Tinha frase famosa, família inteira e abertura corrigida. **As teorias "abrir com grupo" (24 e 26/12) e "frase famosa basta" (27/12) falharam no teste e deixam de ser regra.** Quem viu curtiu bastante (260 curtidas), então o conteúdo não foi o problema principal.
+- **O canal caiu por volume, não por taxa de acerto.** De 10 a 17/12, com cerca de 2 por dia, 7 de 15 vídeos passaram de 500 mil. De 18 a 26/12, com cerca de 1 por dia, 4 de 10. A taxa é parecida (47% x 40%), mas saíram menos vídeos. As views por dia foram de 2,1 mi (30/11 a 13/12) para 0,8 mi (20 a 25/12). O teste de 1 Short por dia não melhorou o resultado de cada vídeo. Voltar a 2 por dia (12:00 e 19:00, lugares e temas diferentes) é a recomendação; quem decide é o MaAn.
+- **O que os maiores desde 13/12 têm em comum:** sorvete 1,78 mi, feira 1,52 mi, descalço 1,23 mi e celular 1,0 mi abrem com o Lucas grande, no máximo um adulto, UM objeto, fundo limpo e título curto de situação. O público percebe a encrenca antes do Lucas. (Tia, 1,08 mi, é a exceção com turma.)
+- **Próximo teste:** Lucas em encrenca, 1 ou 2 personagens, 1 objeto, leitura em meio segundo. No quadro 0, nada de mesa cheia, plateia ou objeto que não faça parte da piada. É hipótese: bola em casa, melancia e lição também tinham dupla e foram mal.
+- Não prometer desempenho antes de postar. Pedir sempre o "continuaram assistindo" do Studio para separar gancho fraco de pouca distribuição.
+
 ## SISTEMA DE LOOP (03/12: retenção abaixo da média; obrigatório em todo vídeo)
 
 **Retenção por vídeo (Windsor, 03/12):** novela 128% (28,6s), Já vou 126% (27,5s), Na volta 125% (26,9s), Vamos ver 116% (24s), vó chega 115% (32s), vou chamar seu pai 114% (28,6s), todo mundo 112% (28s), madrugada 108% (28,5s). Abaixo de 90%: mãe no fim de semana 84% (35s), pai quando algo quebra 84% (34s), DVD 77% (39s). Conclusão: vídeo curto (22 a 26s), uma situação só, piada a cada 3 a 4s, loop.
