@@ -223,6 +223,11 @@ Os últimos roteiros repetiram o mesmo esqueleto: frase-chave 3 vezes, escalada,
 - **Os últimos 7 roteiros (lição, Natal, campainha, pavê, troco, porque não, e em parte o carro) têm o MESMO esqueleto:** frase gritada no 0,0s, bate-boca, alguém desmente, o Lucas dá a última palavra, caixa de pergunta, loop de fala. Mudar frase e lugar não é variar. **Próximos 3 vídeos com estrutura diferente:** montagem de momentos clássicos, adulto absorvido, mania de um personagem. Foram esses os formatos de novela 8,1 mi, irmão imitando 2,0 mi e viagem de carro 1,9 mi.
 - Não mudar regra por causa de um vídeo com poucas horas. Avaliar em blocos de 3 a 5 vídeos.
 
+**28/12 à noite: "Todo recreio:" fez 7,3 mil em 4h15, a pior largada até aqui, com a maior taxa de curtidas (31 por mil views) e cerca de 10 comentários por 10 mil.** Foi o primeiro com a seção NATURALIDADE: olhares e movimento aprovados, MANTER.
+- **Os 4 vídeos de 27 e 28/12 (pavê, troco, porque não, recreio) foram mal, com roteiros, aberturas e estruturas diferentes.** O ponto em comum é o ritmo de 2 por dia, que voltou em 27/12. A recomendação de voltar a 2 por dia fica SUSPENSA: 1 por dia, às 12:00, até o canal reagir. Não está provado que a causa seja essa.
+- **Abertura do recreio era fraca (erro do roteiro):** a turma saindo da sala não mostra problema nenhum, e a primeira piada ("Dá um pedaço?") só chega perto dos 7s. Conversa natural NÃO dispensa o gancho: o conflito aparece no 1º segundo e a primeira piada chega até 3s.
+- Conferir no Studio: coluna Restrições (direitos autorais dos efeitos sonoros), "feito para crianças" e "continuaram assistindo".
+
 ## SISTEMA DE LOOP (03/12: retenção abaixo da média; obrigatório em todo vídeo)
 
 **Retenção por vídeo (Windsor, 03/12):** novela 128% (28,6s), Já vou 126% (27,5s), Na volta 125% (26,9s), Vamos ver 116% (24s), vó chega 115% (32s), vou chamar seu pai 114% (28,6s), todo mundo 112% (28s), madrugada 108% (28,5s). Abaixo de 90%: mãe no fim de semana 84% (35s), pai quando algo quebra 84% (34s), DVD 77% (39s). Conclusão: vídeo curto (22 a 26s), uma situação só, piada a cada 3 a 4s, loop.
