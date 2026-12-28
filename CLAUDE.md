@@ -195,10 +195,11 @@ Os últimos roteiros repetiram o mesmo esqueleto: frase-chave 3 vezes, escalada,
 - **Próximo teste:** Lucas em encrenca, 1 ou 2 personagens, 1 objeto, leitura em meio segundo. No quadro 0, nada de mesa cheia, plateia ou objeto que não faça parte da piada. É hipótese: bola em casa, melancia e lição também tinham dupla e foram mal.
 - Não prometer desempenho antes de postar. Pedir sempre o "continuaram assistindo" do Studio para separar gancho fraco de pouca distribuição.
 
-**28/12: "Cadê o troco do pão?" fez 39 mil em cerca de 16h.** A abertura simples (Lucas grande, um adulto, um objeto) também não bastou. Conta refeita com os 67 Shorts desde 18/11 (sem compilados), a maior amostra até aqui:
+**28/12: "Cadê o troco do pão?" fez 39 mil em cerca de 16h.** **Correção com o Studio (15h): 81,8% continuaram assistindo, o maior número registrado neste manual (típico 75,7 a 76,9%), e 111,3% visualizado.** A abertura simples (Lucas grande, um adulto, um objeto, pergunta conhecida no 0,0s, primeiro corte em 0,7s) FUNCIONOU para segurar e vira o padrão de abertura. O que ficou baixo foi o alcance (40 mil; típico 56 a 221 mil) e os comentários (5). Gancho forte sozinho não garante distribuição. Conta refeita com os 67 Shorts desde 18/11 (sem compilados), a maior amostra até aqui:
 - **Títulos "Toda mãe..." são os que mais acertam:** 10 de 13 passaram de 500 mil (77%) e 7 de 13 passaram de 1 milhão. Os outros títulos: 22 de 54 passaram de 500 mil (41%). Comparando só o mesmo período (18/11 a 05/12), dá 77% x 43%, então não é só efeito da época. **O último "Toda mãe..." foi em 05/12.** Voltar a usar em cerca de 1 a cada 2 ou 3 vídeos, sempre com frase ou situação nova.
 - **Visualizado médio:** de 13 a 25/12, dos 7 vídeos com 115% ou mais, 6 passaram de 650 mil (feira, celular, sorvete, dono da bola, Tia, carro; a exceção foi bola em casa). O loop pesa: a última fala tem que ser uma pergunta que a primeira fala responde.
-- As regras de grupo, dupla e número de personagens no quadro 0 não explicam os resultados. Usar o que a cena pedir.
+- O número de personagens no quadro 0 não explica as views, mas a abertura simples foi a que mais segurou. Preferir ela, salvo quando a cena pedir turma.
+- Nos comentários deste vídeo há pedido por temas de escola. Fazer 1 nos próximos 4 vídeos.
 - Conferir o título na hora de postar: este saiu "no pão" em vez de "do pão".
 
 ## SISTEMA DE LOOP (03/12: retenção abaixo da média; obrigatório em todo vídeo)
