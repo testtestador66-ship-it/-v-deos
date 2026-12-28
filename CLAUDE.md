@@ -202,6 +202,11 @@ Os últimos roteiros repetiram o mesmo esqueleto: frase-chave 3 vezes, escalada,
 - Nos comentários deste vídeo há pedido por temas de escola. Fazer 1 nos próximos 4 vídeos.
 - Conferir o título na hora de postar: este saiu "no pão" em vez de "do pão".
 
+**28/12 à tarde: "Toda mãe: 'Porque não!'" largou fraco: 11 mil em 1h40 (típico 43 a 57 mil em 2h).** Quem viu gostou: 252 curtidas e 11 comentários (cerca de 10 por 10 mil views, a maior taxa registrada aqui). "O que sua mãe nunca deixava?" é o modelo de pergunta a seguir. Ainda é cedo, conferir com 24h e 48h.
+- **A queda é do canal inteiro no feed de Shorts, não de um vídeo:** o feed foi de 1,6 a 3,3 mi de views por dia (30/11 a 11/12) para 0,4 a 1,0 mi (20 a 25/12). O feed de inscritos caiu mais: de 17 mil para 3 mil por dia, com mais inscritos no canal. Isso é compatível com cansaço do formato, mas não prova.
+- **Os últimos 7 roteiros (lição, Natal, campainha, pavê, troco, porque não, e em parte o carro) têm o MESMO esqueleto:** frase gritada no 0,0s, bate-boca, alguém desmente, o Lucas dá a última palavra, caixa de pergunta, loop de fala. Mudar frase e lugar não é variar. **Próximos 3 vídeos com estrutura diferente:** montagem de momentos clássicos, adulto absorvido, mania de um personagem. Foram esses os formatos de novela 8,1 mi, irmão imitando 2,0 mi e viagem de carro 1,9 mi.
+- Não mudar regra por causa de um vídeo com poucas horas. Avaliar em blocos de 3 a 5 vídeos.
+
 ## SISTEMA DE LOOP (03/12: retenção abaixo da média; obrigatório em todo vídeo)
 
 **Retenção por vídeo (Windsor, 03/12):** novela 128% (28,6s), Já vou 126% (27,5s), Na volta 125% (26,9s), Vamos ver 116% (24s), vó chega 115% (32s), vou chamar seu pai 114% (28,6s), todo mundo 112% (28s), madrugada 108% (28,5s). Abaixo de 90%: mãe no fim de semana 84% (35s), pai quando algo quebra 84% (34s), DVD 77% (39s). Conclusão: vídeo curto (22 a 26s), uma situação só, piada a cada 3 a 4s, loop.
