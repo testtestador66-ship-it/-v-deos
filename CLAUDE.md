@@ -273,6 +273,7 @@ Os vídeos que só alternam rostos conversando em cenário vazio vão mal. O que
 - Close parado no máximo 2s; close de quem NÃO está falando só como reação curta (até 1s).
 - Ninguém de costas para a câmera em plano nenhum, nem em plano de ambientação.
 - Pergunta final com fonte grande (mínimo 48px) e caixa larga, legível no celular.
+- **Posição da caixa de pergunta (28/12, pedido do MaAn): mais em cima.** Centro da caixa em cerca de 0.66 da altura e borda de baixo no máximo em 0.72 (y 1380 de 1920), porque a interface do YouTube cobre a parte de baixo. Nunca em cima de rosto.
 
 - Rosto de quem fala sempre de frente ou em 3/4 (ângulo menor que 50°). Nunca de costas ou de lado.
 - Nenhuma cabeça, braço, porta ou parede entre a câmera e o rosto de quem fala. Câmera nunca dentro de objetos.
