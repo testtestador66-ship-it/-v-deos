@@ -195,6 +195,12 @@ Os últimos roteiros repetiram o mesmo esqueleto: frase-chave 3 vezes, escalada,
 - **Próximo teste:** Lucas em encrenca, 1 ou 2 personagens, 1 objeto, leitura em meio segundo. No quadro 0, nada de mesa cheia, plateia ou objeto que não faça parte da piada. É hipótese: bola em casa, melancia e lição também tinham dupla e foram mal.
 - Não prometer desempenho antes de postar. Pedir sempre o "continuaram assistindo" do Studio para separar gancho fraco de pouca distribuição.
 
+**28/12: "Cadê o troco do pão?" fez 39 mil em cerca de 16h.** A abertura simples (Lucas grande, um adulto, um objeto) também não bastou. Conta refeita com os 67 Shorts desde 18/11 (sem compilados), a maior amostra até aqui:
+- **Títulos "Toda mãe..." são os que mais acertam:** 10 de 13 passaram de 500 mil (77%) e 7 de 13 passaram de 1 milhão. Os outros títulos: 22 de 54 passaram de 500 mil (41%). Comparando só o mesmo período (18/11 a 05/12), dá 77% x 43%, então não é só efeito da época. **O último "Toda mãe..." foi em 05/12.** Voltar a usar em cerca de 1 a cada 2 ou 3 vídeos, sempre com frase ou situação nova.
+- **Visualizado médio:** de 13 a 25/12, dos 7 vídeos com 115% ou mais, 6 passaram de 650 mil (feira, celular, sorvete, dono da bola, Tia, carro; a exceção foi bola em casa). O loop pesa: a última fala tem que ser uma pergunta que a primeira fala responde.
+- As regras de grupo, dupla e número de personagens no quadro 0 não explicam os resultados. Usar o que a cena pedir.
+- Conferir o título na hora de postar: este saiu "no pão" em vez de "do pão".
+
 ## SISTEMA DE LOOP (03/12: retenção abaixo da média; obrigatório em todo vídeo)
 
 **Retenção por vídeo (Windsor, 03/12):** novela 128% (28,6s), Já vou 126% (27,5s), Na volta 125% (26,9s), Vamos ver 116% (24s), vó chega 115% (32s), vou chamar seu pai 114% (28,6s), todo mundo 112% (28s), madrugada 108% (28,5s). Abaixo de 90%: mãe no fim de semana 84% (35s), pai quando algo quebra 84% (34s), DVD 77% (39s). Conclusão: vídeo curto (22 a 26s), uma situação só, piada a cada 3 a 4s, loop.
