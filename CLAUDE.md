@@ -6,6 +6,22 @@ Ele guarda o motor de renderização, os exemplos e os vídeos finais (pasta `vi
 O dono do canal é o MaAn. Fale sempre em português do Brasil, direto e curto, sem travessões (—).
 
 
+## NATURALIDADE (28/12, pedido do MaAn, VALE ACIMA DE TODAS AS REGRAS DE CÂMERA E ROSTO)
+
+O MaAn disse que os vídeos estão estranhos: os personagens olham para a câmera quando falam com outra pessoa e se movem duro. A causa foi a regra "rosto sempre de frente", que fica CANCELADA.
+- **Quem fala olha para com quem fala.** Nunca para a lente. Olhar para a câmera só em uma piada de "você viu isso?", no máximo 1 vez por vídeo e por até 0,6s.
+- **Quem está em 3/4 é a CÂMERA, não o personagem.** Ela fica a uns 40 graus da linha do olhar, e os dois olhos aparecem mesmo com ele olhando para o lado. Perfil em plano aberto, com os dois no quadro, pode.
+- **Use `motor/natural.js`** (cole depois do common.js) em todo personagem de toda cena:
+  - `vivo(st, t, { seed, olhos, plano, fala, ouve, gesto })` antes do `applyState`. `plano` é a lista de para onde ele olha em cada instante. Os olhos chegam antes, depois a cabeça, depois o tronco. Também faz respiração, troca de peso, gesto na fala e aceno de quem ouve. Um `seed` diferente por personagem.
+  - `camFala(cabeça, alvo, { lado })` para quem fala e `camDupla(cabeçaA, cabeçaB)` para os dois. As duas câmeras do mesmo lado da linha entre os personagens.
+  - Corpo meio virado para o outro: `yaw = faceTo(eu, outro) * .3` a `.5`. Nunca os dois de frente para a lente, lado a lado.
+- **Todo olhar tem motivo:** pessoa, objeto da cena ou lugar de onde veio o som. Quando algo acontece, os olhares chegam em tempos diferentes (0,1 a 0,3s entre um e outro).
+- **Ninguém fica só parado falando.** Cada um faz uma coisa comum enquanto conversa (desembrulhar, mastigar, ajeitar a mochila, sentar). O gesto acompanha a frase e volta ao repouso.
+- **Expressão no tamanho certo:** cara exagerada só no pico da piada, 1 ou 2 vezes por vídeo. No resto, normal. Se todo mundo grita e arregala o olho o tempo todo, nada é engraçado.
+- **Humor:** conversa que uma criança teria de verdade, com frase curta e resposta seca. A graça vem da situação, da pausa (0,3 a 0,6s antes da resposta), da contradição e da retomada de uma fala de antes. Nada de explicar a piada, frase de efeito ou todos gritando.
+- **Vozes:** tom de conversa. Só 1 ou 2 falas gritadas por vídeo.
+- **Conferir no grid:** em cada quadro de conversa, para quem cada um está olhando? Se a resposta for "para a câmera", refaça.
+
 ## CURTIDAS E COMENTÁRIOS (21/12, vale acima de tudo que contrariar isto)
 
 Medido nos 2.172 comentários e nas curtidas dos últimos 28 dias (Windsor).
@@ -280,7 +296,7 @@ Os vídeos que só alternam rostos conversando em cenário vazio vão mal. O que
 - Pergunta final com fonte grande (mínimo 48px) e caixa larga, legível no celular.
 - **Posição da caixa de pergunta (28/12, pedido do MaAn): mais em cima.** Centro da caixa em cerca de 0.66 da altura e borda de baixo no máximo em 0.72 (y 1380 de 1920), porque a interface do YouTube cobre a parte de baixo. Nunca em cima de rosto.
 
-- Rosto de quem fala sempre de frente ou em 3/4 (ângulo menor que 50°). Nunca de costas ou de lado.
+- Os dois olhos e a boca de quem fala aparecem, com a CÂMERA em 3/4. O personagem olha para o outro, não para a lente (ver NATURALIDADE).
 - Nenhuma cabeça, braço, porta ou parede entre a câmera e o rosto de quem fala. Câmera nunca dentro de objetos.
 - Cabelo nunca cobre os olhos ou a boca. Nada de cabeça cortada.
 - Sinal do giro de cabeça: `hy` positivo vira para a esquerda do personagem.

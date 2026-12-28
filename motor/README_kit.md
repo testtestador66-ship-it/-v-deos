@@ -20,3 +20,5 @@ node 18+, `npm i playwright && npx playwright install chromium`, python3 + numpy
 - yaw: frente do personagem = (sin(yaw), cos(yaw)).
 - `look(posCam, alvo, fov)`; faceCam usa a direção real da cabeça (exemplo_mercado).
 - Overlay em canvas 2D: `outlined(txt, x, y, size, fill, stroke, lw)`, `vignette()`.
+
+- `natural.js`: olhar, escuta, gesto e câmeras de conversa (`vivo`, `camFala`, `camDupla`). Obrigatório, ver NATURALIDADE no CLAUDE.md.
