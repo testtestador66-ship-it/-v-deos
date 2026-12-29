@@ -235,6 +235,9 @@ Os últimos roteiros repetiram o mesmo esqueleto: frase-chave 3 vezes, escalada,
 - **A virada é uma ação** (entrar ajoelhado no mar, fazer o irmão se oferecer para a louça), não uma revelação falada.
 - Não criar regra nova por causa de um vídeo só. Avaliar os próximos 3 a 5 com este modelo.
 
+**29/12 à tarde: "Toda mãe passando protetor" fez 27 mil em cerca de 2h20 (porque não: 11 mil em 1h40; recreio: 7 mil em 4h15; típico: 43 a 57 mil em 2h).** Melhor que os 4 anteriores, ainda abaixo do típico. O MaAn aprovou. É o 1º teste do modelo "uma brincadeira visual que piora": seguir com ele.
+- **ASSUNTO DE INTERESSE DE TODOS (pedido do MaAn, regra fixa):** criança, adulto e avó, de qualquer região, precisam ter vivido a situação. Teste: "minha mãe, meu irmão e meu avô entendem e já passaram por isso?" Se um deles ficar de fora, trocar o tema.
+
 ## SISTEMA DE LOOP (03/12: retenção abaixo da média; obrigatório em todo vídeo)
 
 **Retenção por vídeo (Windsor, 03/12):** novela 128% (28,6s), Já vou 126% (27,5s), Na volta 125% (26,9s), Vamos ver 116% (24s), vó chega 115% (32s), vou chamar seu pai 114% (28,6s), todo mundo 112% (28s), madrugada 108% (28,5s). Abaixo de 90%: mãe no fim de semana 84% (35s), pai quando algo quebra 84% (34s), DVD 77% (39s). Conclusão: vídeo curto (22 a 26s), uma situação só, piada a cada 3 a 4s, loop.
