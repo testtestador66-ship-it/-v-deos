@@ -228,6 +228,13 @@ Os últimos roteiros repetiram o mesmo esqueleto: frase-chave 3 vezes, escalada,
 - **Abertura do recreio era fraca (erro do roteiro):** a turma saindo da sala não mostra problema nenhum, e a primeira piada ("Dá um pedaço?") só chega perto dos 7s. Conversa natural NÃO dispensa o gancho: o conflito aparece no 1º segundo e a primeira piada chega até 3s.
 - Conferir no Studio: coluna Restrições (direitos autorais dos efeitos sonoros), "feito para crianças" e "continuaram assistindo".
 
+**29/12 (comparação quadro a quadro: praia, sorvete e irmão imitando x pavê e troco do pão).** Duração (21 a 25s) e número de cortes (11 a 25) são parecidos nos dois grupos, então o problema não é a edição. A diferença visível está no roteiro. É hipótese, com amostra pequena (carro e Natal eram de conversa e foram bem):
+- **Uma brincadeira só, que se VÊ no corpo ou no objeto e piora a cada etapa** (o Lucas cada vez mais fundo no mar, cada pote é uma decepção, cada gesto copiado). Os fracos são gente parada lado a lado, trocando desculpas, com a história mudando de assunto.
+- **Teste do mudo:** sem som e sem legenda, dá para entender a piada e ver que está piorando? Se não, trocar a ideia.
+- **Poucas falas:** até 45 palavras no vídeo, até 6 por fala.
+- **A virada é uma ação** (entrar ajoelhado no mar, fazer o irmão se oferecer para a louça), não uma revelação falada.
+- Não criar regra nova por causa de um vídeo só. Avaliar os próximos 3 a 5 com este modelo.
+
 ## SISTEMA DE LOOP (03/12: retenção abaixo da média; obrigatório em todo vídeo)
 
 **Retenção por vídeo (Windsor, 03/12):** novela 128% (28,6s), Já vou 126% (27,5s), Na volta 125% (26,9s), Vamos ver 116% (24s), vó chega 115% (32s), vou chamar seu pai 114% (28,6s), todo mundo 112% (28s), madrugada 108% (28,5s). Abaixo de 90%: mãe no fim de semana 84% (35s), pai quando algo quebra 84% (34s), DVD 77% (39s). Conclusão: vídeo curto (22 a 26s), uma situação só, piada a cada 3 a 4s, loop.
