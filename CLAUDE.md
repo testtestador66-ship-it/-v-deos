@@ -238,6 +238,12 @@ Os últimos roteiros repetiram o mesmo esqueleto: frase-chave 3 vezes, escalada,
 **29/12 à tarde: "Toda mãe passando protetor" fez 27 mil em cerca de 2h20 (porque não: 11 mil em 1h40; recreio: 7 mil em 4h15; típico: 43 a 57 mil em 2h).** Melhor que os 4 anteriores, ainda abaixo do típico. O MaAn aprovou. É o 1º teste do modelo "uma brincadeira visual que piora": seguir com ele.
 - **ASSUNTO DE INTERESSE DE TODOS (pedido do MaAn, regra fixa):** criança, adulto e avó, de qualquer região, precisam ter vivido a situação. Teste: "minha mãe, meu irmão e meu avô entendem e já passaram por isso?" Se um deles ficar de fora, trocar o tema.
 
+**29/12 às 17:30: protetor subiu para 101 mil em 4h50 (1.915 curtidas); "Pernilongo de madrugada" fez 8 mil em 1h30, com mais gente pulando (MaAn, Studio).** Causas prováveis do pernilongo, não provadas (erros do roteiro, não da execução):
+- **Quadro 0 não mostra a situação:** close torto do rosto, sem cama nem noite reconhecíveis (o prompt pedia luar muito claro e parece dia).
+- **Bicho grande andando na boca e zumbido no primeiro segundo:** imagem e som que incomodam dão vontade de passar. Não abrir vídeo com nojo ou som irritante.
+- **"Ele voltou!" depende de algo que a pessoa não viu.** A primeira fala tem que fazer sentido sozinha.
+- **Saiu 3h20 depois do protetor, que estava subindo.** Um por dia, e esperar o anterior parar de subir.
+
 ## SISTEMA DE LOOP (03/12: retenção abaixo da média; obrigatório em todo vídeo)
 
 **Retenção por vídeo (Windsor, 03/12):** novela 128% (28,6s), Já vou 126% (27,5s), Na volta 125% (26,9s), Vamos ver 116% (24s), vó chega 115% (32s), vou chamar seu pai 114% (28,6s), todo mundo 112% (28s), madrugada 108% (28,5s). Abaixo de 90%: mãe no fim de semana 84% (35s), pai quando algo quebra 84% (34s), DVD 77% (39s). Conclusão: vídeo curto (22 a 26s), uma situação só, piada a cada 3 a 4s, loop.
