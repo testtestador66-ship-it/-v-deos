@@ -244,6 +244,12 @@ Os últimos roteiros repetiram o mesmo esqueleto: frase-chave 3 vezes, escalada,
 - **"Ele voltou!" depende de algo que a pessoa não viu.** A primeira fala tem que fazer sentido sozinha.
 - **Saiu 3h20 depois do protetor, que estava subindo.** Um por dia, e esperar o anterior parar de subir.
 
+**30/12 às 12:30: "Toda mãe passando protetor" passou de 1,17 milhão em cerca de 24h.** Pernilongo 32 mil em 20h30. Sacolas 5 mil em 30 min (cedo demais para avaliar). O modelo "uma brincadeira visual que piora" acertou 1 de 2 até aqui.
+- **Gancho medido em 11 vídeos (volume, início do som e movimento nos 2 primeiros segundos):** não separa bem os que seguraram dos outros. Só os fracos bola em casa e apresentação começaram com som atrasado (220 ms) e baixo. Som e corte certos são o mínimo, não o gancho.
+- **O que se vê no quadro 0 dos que seguraram:** a encrenca já no auge e legível na cara e no corpo (bochechas cheias de bala com a mãe em cima, professora furiosa com a turma em pé, mãe puxando o Lucas pela regata).
+- **Erro do "sacolas":** o quadro 0 mostra o Lucas com 4 sacolas e a mãe calma. Isso é o começo da história, não a encrenca. Abrir com o estado mais exagerado que o loop permitir.
+- **Antes de gravar as vozes:** renderizar 2 ou 3 opções de quadro 0 e o MaAn escolhe.
+
 ## SISTEMA DE LOOP (03/12: retenção abaixo da média; obrigatório em todo vídeo)
 
 **Retenção por vídeo (Windsor, 03/12):** novela 128% (28,6s), Já vou 126% (27,5s), Na volta 125% (26,9s), Vamos ver 116% (24s), vó chega 115% (32s), vou chamar seu pai 114% (28,6s), todo mundo 112% (28s), madrugada 108% (28,5s). Abaixo de 90%: mãe no fim de semana 84% (35s), pai quando algo quebra 84% (34s), DVD 77% (39s). Conclusão: vídeo curto (22 a 26s), uma situação só, piada a cada 3 a 4s, loop.
