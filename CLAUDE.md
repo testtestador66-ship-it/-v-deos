@@ -250,6 +250,14 @@ Os últimos roteiros repetiram o mesmo esqueleto: frase-chave 3 vezes, escalada,
 - **Erro do "sacolas":** o quadro 0 mostra o Lucas com 4 sacolas e a mãe calma. Isso é o começo da história, não a encrenca. Abrir com o estado mais exagerado que o loop permitir.
 - **Antes de gravar as vozes:** renderizar 2 ou 3 opções de quadro 0 e o MaAn escolhe.
 
+**30/12: CADA PALAVRA PRENDE (pedido do MaAn, regra fixa para todo roteiro).**
+- **Primeira fala:** até 4 palavras, entendida sozinha, e deixa uma pergunta na cabeça de quem ouve ("o que ele fez?", "vai dar errado?"). Nunca instrução calma ou explicação.
+- **Quadro 0:** a encrenca no auge, na cara e no corpo do protagonista. Teste: a imagem parada, sem título e sem legenda, faz perguntar "o que aconteceu aqui?". Se não, refazer.
+- **Toda fala faz uma destas 3 coisas:** piora o problema, abre uma pergunta ou dá o troco. Se der para tirar a fala e a história continuar igual, tirar.
+- **A palavra mais forte vem no fim da frase**, e o corte vem logo depois dela.
+- **Sempre uma pergunta aberta:** só responder uma depois de abrir a próxima, até a última fala, que reabre a primeira.
+- **Entrega do roteiro:** tabela com fala, o que ela faz (piora, abre ou troco) e a pergunta que fica aberta. Linha sem função sai.
+
 ## SISTEMA DE LOOP (03/12: retenção abaixo da média; obrigatório em todo vídeo)
 
 **Retenção por vídeo (Windsor, 03/12):** novela 128% (28,6s), Já vou 126% (27,5s), Na volta 125% (26,9s), Vamos ver 116% (24s), vó chega 115% (32s), vou chamar seu pai 114% (28,6s), todo mundo 112% (28s), madrugada 108% (28,5s). Abaixo de 90%: mãe no fim de semana 84% (35s), pai quando algo quebra 84% (34s), DVD 77% (39s). Conclusão: vídeo curto (22 a 26s), uma situação só, piada a cada 3 a 4s, loop.
