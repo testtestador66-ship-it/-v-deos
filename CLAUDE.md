@@ -258,6 +258,12 @@ Os últimos roteiros repetiram o mesmo esqueleto: frase-chave 3 vezes, escalada,
 - **Sempre uma pergunta aberta:** só responder uma depois de abrir a próxima, até a última fala, que reabre a primeira.
 - **Entrega do roteiro:** tabela com fala, o que ela faz (piora, abre ou troco) e a pergunta que fica aberta. Linha sem função sai.
 
+**01/01: GANCHO (regra aprovada pelo MaAn depois de "Pai abrindo o pote", 65% continuaram; típico 73 a 78%).**
+- No 0,0s alguém já está encrencado, e a primeira fala é a bronca, a acusação ou a pergunta que todo mundo já ouviu.
+- Esforço, tentativa ou preparação não abre vídeo.
+- A cena mais exagerada do roteiro vai para o primeiro segundo.
+- Antes de produzir o resto, o MaAn aprova os 3 primeiros segundos em movimento e com som.
+
 ## SISTEMA DE LOOP (03/12: retenção abaixo da média; obrigatório em todo vídeo)
 
 **Retenção por vídeo (Windsor, 03/12):** novela 128% (28,6s), Já vou 126% (27,5s), Na volta 125% (26,9s), Vamos ver 116% (24s), vó chega 115% (32s), vou chamar seu pai 114% (28,6s), todo mundo 112% (28s), madrugada 108% (28,5s). Abaixo de 90%: mãe no fim de semana 84% (35s), pai quando algo quebra 84% (34s), DVD 77% (39s). Conclusão: vídeo curto (22 a 26s), uma situação só, piada a cada 3 a 4s, loop.
